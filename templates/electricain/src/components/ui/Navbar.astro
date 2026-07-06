@@ -1,0 +1,165 @@
+---
+const services = [
+  { label: "Consumer Unit Upgrade",               href: "/consumer-unit-upgrade" },
+  { label: "EICR Certificate",                    href: "/eicr-certificates" },
+  { label: "Electrical Rewire",                   href: "/electrical-rewiring" },
+  { label: "Electrical Fault Finding",            href: "/electrical-fault-finding" },
+  { label: "Electrical Socket Installation",      href: "/electrical-socket-installation" },
+  { label: "Electric Cooker Installation",        href: "/electric-cooker-installations" },
+  { label: "Electric Shower Installation",        href: "/electric-shower-installation" },
+  { label: "EV Charger Installation",             href: "/electric-vehicle-home-charger-installation" },
+  { label: "Ceiling Fan Installation",            href: "/ceiling-fan-installations" },
+  { label: "Outdoor Power Plug Installation",     href: "/outdoor-power-plug-installation" },
+  { label: "Underfloor Heating Installation",     href: "/electric-under-floor-heating-installation" },
+  { label: "Underfloor Heating Repair",           href: "/electric-under-floor-heating-repair" },
+  { label: "Extractor Fan Installation & Repair", href: "/extractor-fan-installation-repair-replacement" },
+  { label: "Smart Home System Installation",      href: "/smart-homes-system-installation" },
+  { label: "Fire Alarm Installation",             href: "/fire-alarm-installers" },
+  { label: "Smoke Detector Installation",         href: "/smoke-detector-installation" },
+  { label: "Emergency Lighting",                  href: "/emergency-lighting-installers" },
+  { label: "Security Lighting Installation",      href: "/security-lighting-installation" },
+  { label: "Surge Protection Installation",       href: "/surge-protection-installations" },
+  { label: "PAT Testing",                         href: "/pat-testing" },
+  { label: "Emergency Electricians",              href: "/emergency-electricians" },
+];
+---
+
+<div class="mt-20">
+  <nav class="w-full top-0 left-0 z-50 fixed bg-white shadow-sm">
+    <header class="flex flex-col lg:flex-row justify-between items-center my-4 px-6 md:px-12 xl:px-20">
+
+      <!-- Logo -->
+      <div class="flex w-full lg:w-auto items-center justify-between">
+        <a href="/" class="flex items-center space-x-3">
+          <img src="/logo.png" class="h-11" alt="{{name}} Logo" />
+        </a>
+
+        <!-- Mobile hamburger -->
+        <details class="lg:hidden relative" id="mobile-menu">
+          <summary class="list-none cursor-pointer w-8 h-8 flex items-center justify-center">
+            <svg class="open-icon w-8 h-8 text-black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+            <svg class="close-icon w-8 h-8 text-black hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </summary>
+
+          <!-- Mobile panel -->
+          <div class="absolute right-0 top-full mt-2 w-72 bg-white border border-gray-200 rounded-2xl shadow-xl z-50 max-h-[80vh] overflow-y-auto">
+            <ul class="font-medium flex flex-col p-3 space-y-0.5">
+              <li><a href="/"      class="block py-2.5 px-4 text-black rounded-xl hover:bg-gray-50 transition-colors">Home</a></li>
+              <li><a href="/about" class="block py-2.5 px-4 text-black rounded-xl hover:bg-gray-50 transition-colors">About</a></li>
+              <li><p class="px-4 pt-3 pb-1 text-xs font-semibold text-gray-400 uppercase tracking-wider">Services</p></li>
+              {services.map((s) => (
+                <li>
+                  <a href={s.href} class="block py-2 px-4 text-sm text-black rounded-xl hover:bg-blue-50 hover:text-blue-600 transition-colors">
+                    {s.label}
+                  </a>
+                </li>
+              ))}
+              <li class="pt-2 border-t border-gray-100 mt-1">
+                <a href="/emergency-electricians" class="block py-2.5 px-4 text-red-600 font-medium rounded-xl hover:bg-red-50 transition-colors">
+                  &#9889; Emergency Call-Out
+                </a>
+              </li>
+            </ul>
+          </div>
+        </details>
+      </div>
+
+      <!-- Desktop nav -->
+      <nav class="hidden lg:flex lg:items-center lg:gap-1">
+        <a href="/" class="py-2 px-3 text-black hover:text-blue-600 transition-colors rounded-lg hover:bg-gray-50 text-sm font-medium">Home</a>
+        <a href="/about" class="py-2 px-3 text-black hover:text-blue-600 transition-colors rounded-lg hover:bg-gray-50 text-sm font-medium">About</a>
+
+        <!-- Services dropdown -->
+        <div class="relative" id="services-dropdown">
+          <button
+            id="services-btn"
+            aria-expanded="false"
+            aria-haspopup="true"
+            class="py-2 px-3 text-black hover:text-blue-600 transition-colors rounded-lg hover:bg-gray-50 text-sm font-medium flex items-center gap-1"
+          >
+            Services
+            <svg id="services-chevron" class="w-4 h-4 transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+            </svg>
+          </button>
+
+          <!-- Dropdown panel -->
+          <div id="services-panel" class="absolute right-0 top-full mt-2 w-[620px] bg-white border border-gray-200 rounded-2xl shadow-2xl z-50 hidden">
+            <div class="p-5">
+              <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-3">All Services</p>
+              <div class="grid grid-cols-2 gap-x-4 gap-y-0.5">
+                {services.map((s) => (
+                  <a href={s.href} class="flex items-center gap-2 px-3 py-2 rounded-xl text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition-colors group">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-500 flex-shrink-0 opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                    {s.label}
+                  </a>
+                ))}
+              </div>
+              <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                <span class="text-sm text-gray-500">Need immediate help?</span>
+                <a href="/emergency-electricians" class="inline-flex items-center gap-1.5 px-4 py-2 bg-red-50 text-red-600 rounded-xl text-sm font-medium hover:bg-red-100 transition-colors">
+                  &#9889; Emergency Call-Out
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="/emergency-electricians" class="py-2 px-3 text-red-600 hover:text-red-700 transition-colors rounded-lg hover:bg-red-50 text-sm font-medium">
+          &#9889; Emergency
+        </a>
+      </nav>
+
+
+    </header>
+  </nav>
+</div>
+
+<style is:inline>
+  details > summary               { list-style: none; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] .open-icon        { display: none; }
+  details[open] .close-icon       { display: flex !important; }
+  details .absolute, #services-panel {
+    animation: navFade 0.18s ease-out;
+  }
+  @keyframes navFade {
+    from { opacity: 0; transform: translateY(-8px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+</style>
+
+<script>
+  const btn     = document.getElementById('services-btn');
+  const panel   = document.getElementById('services-panel');
+  const chevron = document.getElementById('services-chevron');
+  const wrapper = document.getElementById('services-dropdown');
+
+  if (btn && panel && chevron && wrapper) {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = !panel.classList.contains('hidden');
+      panel.classList.toggle('hidden', open);
+      chevron.style.transform = open ? '' : 'rotate(180deg)';
+      btn.setAttribute('aria-expanded', String(!open));
+    });
+    document.addEventListener('click', (e) => {
+      if (!wrapper.contains(e.target as Node)) {
+        panel.classList.add('hidden');
+        chevron.style.transform = '';
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        panel.classList.add('hidden');
+        chevron.style.transform = '';
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+</script>

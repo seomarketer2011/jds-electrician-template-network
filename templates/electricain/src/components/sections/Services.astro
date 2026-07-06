@@ -1,0 +1,92 @@
+---
+import { Image } from "astro:assets";
+import Section from "./Section.astro";
+
+import c1 from "../../assets/pics/celing.webp";
+import c2 from "../../assets/pics/rewire.webp";
+import c3 from "../../assets/pics/cook.webp";
+import c4 from "../../assets/pics/floor.webp";
+import c5 from "../../assets/pics/car.webp";
+import c6 from "../../assets/pics/emergency.webp";
+
+const services = [
+  { label: "Ceiling Fan Installation",       img: c1, href: "/ceiling-fan-installations" },
+  { label: "Electrical Rewire",              img: c2, href: "/electrical-rewiring" },
+  { label: "Electric Cooker Installation",   img: c3, href: "/electric-cooker-installations" },
+  { label: "Underfloor Heating",             img: c4, href: "/electric-under-floor-heating-installation" },
+  { label: "EV Charger Installation",        img: c5, href: "/electric-vehicle-home-charger-installation" },
+  { label: "Emergency Electricians",         img: c6, href: "/emergency-electricians" },
+];
+
+const included = [
+  "Consumer Unit Upgrades",
+  "EICR Certificates",
+  "Electrical Fault Finding",
+  "Socket & Lighting Installations",
+  "Fire & Smoke Alarms",
+  "PAT Testing",
+  "EV Charger Installation",
+  "Smart Home Systems",
+  "Surge Protection",
+  "Emergency Call-Outs",
+];
+---
+
+<Section id="services">
+  <div class="py-16 md:py-24">
+
+    <!-- Header -->
+    <div class="text-center mb-12">
+      <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">What We Do</span>
+      <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-4">[[Electrical Services|Our Services]] in {{location}}</h2>
+      <p class="text-gray-500 max-w-2xl mx-auto">
+        [[Reliable|Professional|Expert]] electrical services for homes and businesses across {{location}} and surrounding areas.
+        [[Fully certified|NICEIC approved]] — [[no call-out fee|free quotes]].
+      </p>
+    </div>
+
+    <!-- Service cards grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-16">
+      {services.map(s => (
+        <a href={s.href} class="group relative overflow-hidden rounded-2xl bg-zinc-900 aspect-[4/3] block">
+          <Image
+            src={s.img}
+            alt={s.label}
+            class="w-full h-full object-cover opacity-60 group-hover:opacity-40 group-hover:scale-105 transition-all duration-300"
+            widths={[400, 800]}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 flex flex-col justify-end p-5">
+            <span class="text-white font-medium text-lg leading-tight">{s.label}</span>
+            <span class="text-[#1d4ed8] text-sm mt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-200">View service →</span>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <!-- What's included strip -->
+    <div class="grid md:grid-cols-2 gap-10 items-center border border-gray-200 rounded-2xl p-8 md:p-12 bg-white">
+      <div>
+        <h3 class="text-2xl font-medium text-zinc-900 mb-2">[[All services|Everything]] under one roof</h3>
+        <p class="text-gray-500 mb-6">
+          {{name}} [[handles|covers]] the [[full range|complete spectrum]] of domestic and [[light commercial|small commercial]] electrical work across {{location}}.
+        </p>
+        <a href="/emergency-electricians" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-zinc-900 text-white text-sm font-medium hover:bg-[#1d4ed8] transition-colors">
+          &#9889; 24/7 Emergency Call-Out
+        </a>
+      </div>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+        {included.map(item => (
+          <li class="flex items-center gap-2.5 text-sm text-gray-700">
+            <svg class="w-4 h-4 text-[#1d4ed8] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            {item}
+          </li>
+        ))}
+      </ul>
+    </div>
+
+  </div>
+</Section>

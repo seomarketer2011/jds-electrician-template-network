@@ -1,0 +1,30 @@
+---
+type Props = {
+  title: string;
+  description: string;
+};
+
+const { title, description } = Astro.props;
+---
+
+<details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+  <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+    <span class="text-base font-medium text-zinc-900 leading-snug">{title}</span>
+    <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+      <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+        <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+      </svg>
+    </span>
+  </summary>
+  <div class="px-6 pb-5">
+    <div class="h-px bg-gray-100 mb-4"></div>
+    <p class="text-gray-600 text-sm leading-relaxed">{description}</p>
+  </div>
+</details>
+
+<style>
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary { list-style: none; }
+  details[open] .faq-chevron { transform: rotate(180deg); }
+  .faq-chevron { transition: transform 0.2s ease; }
+</style>

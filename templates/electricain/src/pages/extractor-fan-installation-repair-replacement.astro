@@ -1,0 +1,450 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import { Image } from "astro:assets";
+import heroImg from "../assets/pics/Electrician-1.webp";
+---
+
+<MainLayout title="Extractor Fan Installation & Repair {{location}} | Bathroom, Kitchen & Commercial Ventilation" description="Professional extractor fan installation, repair, and replacement in {{location}}. Serving homes and businesses. Fast callouts, quiet fans, and certified compliance.">
+
+  <!-- HERO -->
+  <section slot="hero" class="pt-16 pb-0 px-4 mx-auto max-w-screen-xl lg:pt-24 lg:px-6">
+    <div class="grid md:grid-cols-2 gap-12 items-center pb-20 lg:pb-28">
+
+      <div>
+        <!-- Eyebrow -->
+        <div class="inline-flex items-center gap-2 mb-5">
+          <span class="h-px w-8 bg-[#1d4ed8]"></span>
+          <span class="text-[#1d4ed8] text-sm font-medium tracking-wide uppercase">{{name}} — {{location}}</span>
+        </div>
+
+        <h1 class="text-4xl md:text-5xl font-medium mb-5 leading-tight text-zinc-900">Extractor Fan Installation, Repair and Replacement: Domestic &amp; Commercial Ventilation Solutions in {{location}}</h1>
+        <p class="text-lg mb-6 text-gray-500 leading-relaxed">We offer expert extractor fan installation, repair, and replacement services in {{location}} for residential and commercial properties. Our certified electricians provide comprehensive installation services for both domestic and commercial extractor fans, ensuring safe, efficient, and regulation-compliant work whether you’re upgrading a faulty fan, improving ventilation in wet rooms, or installing a new system for compliance. Customers can easily request a free quote for extractor fan installation, repair, or replacement.</p>
+
+        <!-- Star rating -->
+        <div class="flex items-center gap-2 mb-6">
+          <div class="flex text-yellow-400"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg></div>
+          <span class="text-sm text-gray-600"><strong>4.9 out of 5</strong> — 200+ verified reviews</span>
+        </div>
+
+        <!-- CTAs -->
+        <div class="flex flex-wrap gap-3 mb-6">
+          <a href="tel:{{phone}}" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl text-white text-lg font-medium transition-all hover:opacity-90 active:scale-95 shadow-lg shadow-blue-200" style="background-color: #1d4ed8;">
+            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg> Call Now: {{phone}}
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 rounded-2xl border border-zinc-900 bg-white text-zinc-900 text-lg font-medium transition-all hover:bg-zinc-900 hover:text-white">
+            Free Quote →
+          </a>
+        </div>
+
+        <!-- Micro trust -->
+        <div class="flex flex-wrap gap-4 text-sm text-gray-500">
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> No call-out fee</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Free quotes</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Workmanship guaranteed</span>
+        </div>
+      </div>
+
+      <!-- Image: gradient stats + available badge -->
+      <div class="hidden md:block relative rounded-2xl overflow-hidden">
+        <Image
+          src={heroImg}
+          alt="Extractor Fan Installation, Repair and Replacement: Domestic &amp; Commercial Ventilation Solutions in {{location}}"
+          class="w-full h-[460px] object-cover"
+          loading="eager"
+          fetchpriority="high"
+          widths={[460, 800, 1200]}
+          sizes="(max-width: 768px) 0px, (max-width: 1280px) 50vw, 640px"
+        />
+        <!-- Gradient stats overlay -->
+        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/65 to-transparent p-6">
+          <div class="flex justify-around">
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">10+</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Years Exp.</p>
+            </div>
+            <div class="w-px bg-white/20 self-stretch"></div>
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">500+</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Jobs in {{location}}</p>
+            </div>
+            <div class="w-px bg-white/20 self-stretch"></div>
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">60 min</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Response</p>
+            </div>
+          </div>
+        </div>
+        <!-- Available Now badge -->
+        <div class="absolute top-4 right-4 bg-white rounded-xl shadow-lg px-3 py-2 flex items-center gap-2 border border-gray-100">
+          <span class="relative flex h-2.5 w-2.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
+          </span>
+          <span class="text-xs font-semibold text-zinc-900">Available Now</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="py-5 px-4 bg-zinc-900">
+    <div class="max-w-screen-xl mx-auto">
+      <div class="flex flex-wrap justify-center md:justify-between items-center gap-x-8 gap-y-3">
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> NICEIC Approved Contractor</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> BS 7671 18th Edition</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Part P Building Regs</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Fully Insured &amp; Certified</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE (3 feature cards) -->
+  <section class="py-14 px-4">
+    <div class="max-w-screen-xl mx-auto grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">Fast Response in {{location}}</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">60-minute emergency response. Same-day appointments available across {{location}} and surrounding areas.</p>
+      </div>
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">NICEIC Certified &amp; Compliant</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">All work is Part P compliant, fully certified, and Building Regs notified. Every job comes with a completion certificate.</p>
+      </div>
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">Fixed-Price, No Surprises</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">Transparent quotes before any work begins. No hidden costs, no call-out fee. Just honest pricing from {{name}}.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="pb-16 px-4">
+    <div class="max-w-4xl mx-auto service-content">
+      <p>Our happy customers consistently praise the excellent job our electricians do, reflecting our commitment to quality service and customer satisfaction.</p><p>This is a dedicated service provided under our wider Electricians {{location}} offering.</p><h3>Complete Extractor Fan Services in {{location}}</h3><p>Our team are experienced extractor fan installers for all property types.</p><p>We handle:</p><ul><li><p>New extractor fan installations</p></li><li><p>Bathroom extractor fan installation and upgrades</p></li><li><p>Supply, fitting, and maintenance of bathroom extractor fans for condensation and mould prevention</p></li><li><p>Emergency replacements for failed or noisy fans</p></li><li><p>Electrical and ductwork troubleshooting</p></li><li><p>Upgrades for higher airflow and quieter operation</p></li><li><p>Ventilation design for new bathrooms or kitchens</p></li><li><p>External grille fitting and sealing</p></li><li><p>Multi-room or zoned extraction setups</p></li></ul><p>Every install is designed to meet airflow performance targets and Building Regulation requirements.</p><h3>Fan Types We Supply and Install</h3><ul><li><p><strong>Axial Fans</strong> – For short duct runs through walls or windows</p></li><li><p><strong>Centrifugal Fans</strong> – Higher pressure fans for long or ducted systems</p></li><li><p><strong>Inline Fans</strong> – Discreet ceiling or loft installs with low noise</p></li><li><p><strong>Mixed-Flow Fans</strong> – Combining high airflow with quieter performance</p></li><li><p><strong>Wall Fans</strong> – Directly mounted on external walls for easy installation and effective bathroom ventilation</p></li><li><p><strong>Kitchen extractor fan installation</strong> – For effective removal of cooking fumes and odours in domestic kitchens</p></li><li><p><strong>Commercial Kitchen Extracts</strong> – Installation and maintenance of cooker hoods and cooker hood systems, including canopy fans and filters, for commercial kitchens</p></li><li><p><strong>IP Rated Low-Voltage Fans</strong> – Safe for wet zones like Zone 1 bathrooms</p></li><li><p><strong>Heat Recovery Extractors</strong> – Supply and extract with thermal efficiency</p></li></ul><p>We supply and install all types of bathroom fans and kitchen extractor fans. We select each fan based on room size, location, duct length, noise limits, and end-use.</p><h3>Common Signs You Need Ventilation Work</h3><ul><li><p>Excessive condensation on windows and ceilings</p></li><li><p>Mould, mildew, or damp patches appearing regularly</p></li><li><p>Fans running loudly or not turning on — excessive noise from an old fan may indicate it needs replacement</p></li><li><p>Steamed mirrors that don’t clear quickly</p></li><li><p>Musty odours in bathrooms or kitchens</p></li><li><p>Discoloured ceiling paint near showers or cookers</p></li><li><p>Long drying times for clothes or towels indoors</p></li><li><p>Ageing or old fan units that no longer perform efficiently</p></li></ul><p>Poor ventilation can lead to long-term property damage and health concerns.</p><h3>Installation Workflow</h3><p>Our whole process is managed from assessment to final handover:</p><ol><li><p><strong>Initial Assessment</strong> – We measure air changes/hour, room size, and duct route feasibility</p></li><li><p><strong>Specification &amp; Fan Selection</strong> – Based on performance, location, and use-case</p></li><li><p><strong>Wiring &amp; Isolation</strong> – Electrical wiring is installed or adapted as needed, including correct fused spurs or lighting loop integration. We offer options for different switches, such as timers, humidistats, or manual switches, and can install a separate switch for independent fan control if required.</p></li><li><p><strong>Duct Routing &amp; Weatherproofing</strong> – External vent installation with backdraught shutters</p></li><li><p><strong>Installation &amp; Sealing</strong> – Vibration-free, compliant install with sound-dampening where needed</p></li><li><p><strong>Functional Testing</strong> – Run-on timers, humidistat activation, and airflow test</p></li><li><p><strong>User Handover</strong> – Guidance on controls, settings, and maintenance</p></li><li><p><strong>Finishing Touches</strong> – We make good any holes, patch surfaces, and redecorate as needed to ensure a polished, finished appearance.</p></li></ol><p>Every fan installed is correctly fused, zoned, and IP-rated as needed.</p><h3>Upgrade Options</h3><ul><li><p>Replace your existing extractor fan with a higher-performance centrifugal or inline model for better airflow, especially in moisture-prone areas.</p></li><li><p>Old fans can be replaced with smart-enabled units controllable via app or voice.</p></li><li><p>Install a replacement fan when your existing extractor fan is no longer effective or has failed.</p></li><li><p>Upgrade ducting to improve airflow and reduce back-pressure.</p></li><li><p>Add integral LED lighting or silent motor options.</p></li><li><p>Install extractor fans with continuous/trickle flow for constant ventilation.</p></li><li><p>Link to MVHR or centralised extract systems for whole-home performance.</p></li></ul><p>We also recommend external wall louvre upgrades and insulated ducting for colder climates.</p><h3>Repair Services</h3><ul><li><p>Motor not running or fan dead</p></li><li><p>Fan excessively noisy, rattling, or vibrating</p></li><li><p>Faulty run-on timer or pull cord</p></li><li><p>Ducting disconnected or leaking into loft voids</p></li><li><p>Fan running constantly or not switching off</p></li><li><p>Isolator switch fault or circuit wiring issues</p></li></ul><p>Our extractor fan repair services are available for a range of issues, including both domestic and commercial extractor fans.</p><p>We carry parts for major fan brands and offer quick diagnostics with minor fixes on-site.</p><p>In some cases, repairing a fan—such as fixing the motor or internal components—may not be practical or cost-effective, and replacing the unit is often the better solution.</p><h3>Advanced Control Features</h3><ul><li><p>Adjustable timer overrun (1–30 minutes)</p></li><li><p>Humidity threshold setting (40%–90% RH)</p></li><li><p>PIR/motion activation</p></li><li><p>Dual-speed extract with eco trickle setting</p></li><li><p>Smart control via app, Alexa, or Google Home</p></li><li><p>Integral LED status indicators or backlit fascias</p></li></ul><p>Controls are tuned on install to suit room use, daily routines, and property layout.</p><hr><h3>Property Types We Work In</h3><ul><li><p>Private homes and flats</p></li><li><p>Bathrooms, ensuites, utility rooms</p></li><li><p>Tenanted properties &amp; HMOs (compliant with licensing rules)</p></li><li><p>Student lets and residential blocks</p></li><li><p>Commercial kitchens and WCs</p></li><li><p>Beauty salons, gyms, healthcare, and clinics</p></li></ul><p>We handle IP-rated installs in all zones (0–2) and comply with LABC and planning when needed. Our services are available across Greater London and the Home Counties. Planning permission may be required for certain properties, especially in conservation areas or listed buildings, so it is important to consult your local planning department before starting work.</p><h3>Ceiling Fan and Window Fan Alternatives</h3><p>When planning extractor fan installation for your bathroom or kitchen, it’s worth considering ceiling fan and window fan alternatives alongside traditional extractor fans. These options can offer effective ventilation and help maintain excellent air quality, especially in spaces where standard wall or ducted installations may not be practical.</p><p><strong>Ceiling fans</strong> are typically installed directly into the ceiling, providing a centralised solution for air movement and ventilation. In bathrooms with limited wall space or unique layouts, ceiling fans can be an ideal choice, ensuring proper ventilation without taking up valuable wall area. They are also a cost-effective option for straightforward replacement jobs, particularly when existing wiring and ducting can be reused. Ceiling fans are designed to circulate air efficiently, helping to reduce moisture and prevent unpleasant smells, which is essential for maintaining a healthy environment in both domestic and commercial settings.</p><p><strong>Window fans</strong> offer another alternative, especially in situations where wall or ceiling installation is not feasible. These fans are installed by fitting them into a window opening, allowing for direct extraction of moist or stale air. While window fans may slightly obstruct the view, they provide a simple and effective ventilation solution for bathrooms and kitchens that lack suitable wall or ceiling space. Window fans are also relatively easy to install, making them a practical choice for replacement projects or where a quick improvement in air quality is needed.</p><p>When considering extractor fan cost, both ceiling fans and window fans tend to be more affordable than some traditional extractor fan installations. Ceiling fans generally range from £30 to £50, while window fans can cost between £40 and £80. However, it’s important to factor in labour costs and any additional electrical work required for proper installation. Ensuring that all wiring, ducting, and vent connections are completed to a professional standard is essential for safety and long-term performance.</p><p>Regardless of the type of fan installation you choose, compliance with building regulations is crucial. All extractor fan installations, including ceiling and window fans, should be carried out by a qualified electrician to guarantee safe electrical work and adherence to current standards. This not only ensures the job is completed efficiently but also protects your property and occupants from potential hazards.</p><p>In summary, ceiling fan and window fan alternatives can provide cost-effective, practical solutions for extractor fan replacement or new installations in bathrooms and kitchens. By assessing your room’s layout, existing ventilation, and specific needs, you can select the most suitable fan for your space. For the best results, always rely on a professional electrician to carry out the installation, ensuring your new fan delivers proper ventilation, meets all regulatory requirements, and enhances the air quality in your home or business.</p><h3>Building Regulations and Compliance</h3><p>All installs conform to:</p><ul><li><p>Part F – Ventilation performance and extraction rates</p></li><li><p>Part P – Electrical safety and circuit protection</p></li><li><p>Zone classification &amp; IP ratings (BS 7671)</p></li><li><p>HHSRS damp and mould guidelines for landlords</p></li><li><p>NICEIC or NAPIT certification</p></li></ul><p>Certificates issued include MEIWC or EIC depending on work type. Suitable for council inspections, sales, or rental compliance.</p><hr><h3>Extractor Fan Installation &amp; Repair Costs {{location}}</h3><table style="min-width: 50px"><colgroup><col style="min-width: 25px"><col style="min-width: 25px"></colgroup><tbody><tr><th colspan="1" rowspan="1"><p>Service Type</p></th><th colspan="1" rowspan="1"><p>Guide Price (Incl. VAT)</p></th></tr><tr><td colspan="1" rowspan="1"><p>Replace Existing Fan</p></td><td colspan="1" rowspan="1"><p>From £120</p></td></tr><tr><td colspan="1" rowspan="1"><p>Install New Bathroom/Kitchen Fan</p></td><td colspan="1" rowspan="1"><p>£180–£300</p></td></tr><tr><td colspan="1" rowspan="1"><p>Inline Loft-Mounted Fan Install</p></td><td colspan="1" rowspan="1"><p>£250–£450</p></td></tr><tr><td colspan="1" rowspan="1"><p>High-Capacity or Commercial Fan</p></td><td colspan="1" rowspan="1"><p>From £400+</p></td></tr><tr><td colspan="1" rowspan="1"><p>Diagnostic &amp; Repair Callout</p></td><td colspan="1" rowspan="1"><p>From £95</p></td></tr></tbody></table><p>Costs include labour, wall/ceiling works, wiring, testing, and certification.</p><p>Please note: Costs may be higher in London and the South East due to regional labour rates.</p><p>You can request a free quote to have a bathroom extractor fan installed, or for replacing fans near baths or showers.</p><h3>Why Choose Us for Extractor Fan Work in {{location}}?</h3><ul><li><p>NICEIC/NAPIT approved installers</p></li><li><p>Deep understanding of airflow dynamics and compliance</p></li><li><p>Fast turnaround and neat, minimal disruption work</p></li><li><p>Access to leading brands (Envirovent, Airflow, Vent-Axia, Xpelair, Manrose)</p></li><li><p>Transparent pricing with no hidden extras</p></li><li><p>Certification and support for landlords, builders, and homeowners</p></li></ul><p>We don’t just fit fans—we ensure your spaces stay dry, safe, and breathable.</p><hr><h2>Book Extractor Fan Installation or Repair in {{location}}</h2><p>Need to book installation or repair of vents, a kitchen extractor fan, a bathroom extractor fan, or replacement of an existing extractor fan? Contact our certified electricians in {{location}} to book today.</p><p><strong>Call {{phone}}</strong> or request a callback.</p><p>For wider services, see our Electricians {{location}} page.</p>
+    </div>
+  </section>
+
+  <!-- MID-PAGE CTA STRIP -->
+  <section class="py-12 px-4" style="background-color: #1d4ed8;">
+    <div class="max-w-screen-xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="text-white font-semibold text-xl mb-1">Ready to book in {{location}}?</p>
+        <p class="text-white text-sm">Same-day service available — no call-out fee — NICEIC certified</p>
+      </div>
+      <a href="tel:{{phone}}" class="flex-shrink-0 inline-flex items-center gap-3 px-8 py-4 bg-white text-[#1d4ed8] rounded-2xl font-semibold text-lg hover:bg-blue-50 transition-colors">
+        <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg> Call Now: {{phone}}
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 px-4">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12">
+        <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">FAQs</span>
+        <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-4">Common Questions</h2>
+        <p class="text-gray-500 text-base">
+          Still have questions? Call us on
+          <a href="tel:{{phone}}" class="text-[#1d4ed8] font-medium hover:underline">{{phone}}</a>.
+        </p>
+      </div>
+      <div class="flex flex-col gap-3">
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How do I know if my extractor fan needs replacing?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Common signs include loud rattling, poor airflow, persistent condensation, mould growth, a fan not switching on, very slow extraction, or visible wear on the grille or casing. Older fans may also fail to meet current airflow or Building Regulation requirements.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What size extractor fan do I need for my bathroom or kitchen?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Fan size depends on room volume, usage, and duct length. Bathrooms typically require 15–30L/s extraction, while kitchens need 60–90L/s. We calculate airflow and select the correct axial, centrifugal, or inline model during the initial assessment.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can an extractor fan be installed without existing ducting?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. New duct routes can be created through walls, ceilings, or loft spaces. We install external vents, backdraught shutters, and weatherproof grilles as part of the service. If ducting is not feasible, window or ceiling-mounted alternatives may be recommended.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Why is my extractor fan so noisy?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Noise usually indicates worn bearings, imbalance, blocked ducting, incorrect installation, or an old motor. We diagnose the cause and either repair the unit or replace it with a quieter, modern model such as an inline or mixed-flow fan.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do you install fans in Zone 1 bathrooms or wet areas?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. We install low-voltage (SELV) and IP-rated fans for all bathroom zones, including directly above showers. These installs must meet BS 7671 and Part P requirements and should only be carried out by a qualified electrician.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How long does extractor fan installation take?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Most standard replacements take 45–90 minutes. New installations with wiring, ducting, or external vents usually take 2–4 hours. More complex commercial installs may take longer depending on access and building structure.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can you repair an existing extractor fan?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. We repair faults such as failed motors, faulty timers, broken pull cords, disconnected ducting, wiring issues, stuck shutters, and fans that run constantly or won’t turn off. If repairs are not cost-effective, we recommend a replacement solution.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Does every bathroom need an extractor fan?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Under modern Building Regulations, most new bathrooms and ensuites require an extractor fan, especially those with no windows. Landlords must also provide adequate ventilation to prevent mould under HHSRS guidelines.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What is the difference between axial, centrifugal, and inline fans?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Axial fans are used for short duct runs, centrifugal fans provide higher pressure for longer ducts, and inline fans sit in the loft for quieter operation and strong performance. We select the right model based on your layout and airflow requirements.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do you install kitchen extractor fans as well?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. We install domestic kitchen extractor fans and commercial extraction systems including canopy fans, cooker hoods, wall fans, and ducted extraction units designed for high-temperature and grease-laden environments.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Why is condensation forming even though I have a fan?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">The fan may not be powerful enough, the duct may be blocked, the run-on timer may be too short, or the unit may not be positioned correctly. In some cases, upgrading to a centrifugal or inline fan with stronger extraction is necessary.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can you install humidity-controlled extractor fans?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. Humidistat fans automatically activate when moisture levels rise and continue running until humidity drops. These help prevent mould, especially in poorly ventilated bathrooms or rental properties.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do extractor fans need regular maintenance?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. Fans should be cleaned every 6–12 months and ducting checked for blockages. Commercial fans require more frequent maintenance. We offer scheduled servicing for residential and commercial properties.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can a new extractor fan reduce mould and damp?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Absolutely. Correct extraction removes moisture at the source, prevents condensation, and significantly reduces mould growth. Upgrading ventilation is often the most effective long-term solution for damp bathroom ceilings or musty rooms.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Are there quiet or low-noise fan options?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. Inline and mixed-flow fans are extremely quiet because the motor is located in the loft. Silent axial and ultra-low-noise fans are also available for bedrooms, ensuites, and noise-sensitive rooms.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How much does it cost to install an extractor fan?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Typical prices range from £120 for replacements to £180–£300 for new bathroom or kitchen installs. Inline or high-capacity systems cost £250–£450, and commercial systems start at around £400+. Quotes include labour, wiring, ducting, and certification.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can extractor fans be connected to a light switch or run-on timer?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. Fans can be wired to the bathroom light, fitted with adjustable overrun timers, humidistats, pull cords, PIR sensors, or independent isolator switches. We configure controls to suit your preferences and usage patterns.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do I need a certificate for extractor fan installation?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. All electrical work must be certified. You receive a Minor Electrical Installation Works Certificate (MEIWC) or an Electrical Installation Certificate (EIC) depending on the job. This documentation is required for landlords, house sales, and compliance.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do you install fans in HMOs and rental properties?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. We install compliant ventilation systems that meet HHSRS and licensing requirements. Landlords benefit from humidity fans, continuous running fans, and timed extractions to reduce mould complaints.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="py-16 px-4" id="contact">
+    <div class="max-w-screen-xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+
+        <div>
+          <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">Get in Touch</span>
+          <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-5">Contact {{name}}</h2>
+          <p class="text-gray-500 leading-relaxed mb-8">Need an electrician in {{location}}? Get in touch for a free, no-obligation quote. We respond same-day to all enquiries.</p>
+          <div class="flex flex-col gap-5">
+            <a href="tel:{{phone}}" class="flex items-center gap-4 group">
+              <span class="w-11 h-11 rounded-xl bg-zinc-100 group-hover:bg-[#1d4ed8] flex items-center justify-center transition-colors flex-shrink-0">
+                <svg class="w-5 h-5 text-zinc-600 group-hover:text-white transition-colors" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-gray-400 mb-0.5">Phone</p>
+                <p class="text-zinc-900 font-medium">{{phone}}</p>
+              </div>
+            </a>
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-zinc-100 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-gray-400 mb-0.5">Address</p>
+                <p class="text-zinc-900 font-medium">{{street}}, {{location}}, {{postcode}}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-zinc-900 rounded-2xl p-8 md:p-10 text-white">
+          <h3 class="text-2xl font-medium mb-2">Book a Free Quote</h3>
+          <p class="text-zinc-400 text-sm mb-6">Available 24/7 — no call-out fee — same-day response across {{location}}.</p>
+          <div class="flex flex-col gap-3">
+            <a href="tel:{{phone}}" class="w-full text-center py-3.5 rounded-xl bg-[#1d4ed8] text-white font-medium hover:opacity-90 transition-opacity">
+              Call Now: {{phone}}
+            </a>
+          </div>
+          <div class="mt-6 pt-6 border-t border-zinc-800 flex flex-wrap gap-4">
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> No call-out fee</span>
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> NICEIC Approved</span>
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Workmanship guaranteed</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</MainLayout>
+
+<style>
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary { list-style: none; }
+  details[open] .faq-chevron { transform: rotate(180deg); }
+  .faq-chevron { transition: transform 0.2s ease; }
+</style>

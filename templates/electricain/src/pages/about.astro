@@ -1,0 +1,86 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import Sponsors from "../components/sections/Sponsors.astro";
+import Services from "../components/sections/Services.astro";
+---
+
+<MainLayout title="{{meta_title}}">
+	<main class="space-y-20">
+        [[
+        <!-- Variant 1 -->
+        <div class="py-8 px-4 mx-auto max-w-screen-xl lg:py-16 lg:px-3">
+            <div class="relative flex flex-col-reverse items-center md:flex-row" id="hero">
+                <div class="row items-center py-5 md:pb-20 md:pt-10">
+                    <div class="text-center space-y-10">
+                        <h2 class="text-5xl font-medium leading-none md:text-6xl">
+                            [[Professional Electricians|Licensed Electrical Services|Expert Electrical Solutions]] [[You Can Trust|Ready to Help|Available 24/7]]
+                        </h2>
+                        <p class="mt-6 mb-8 text-xl font-normal leading-7 sm:mb-12">
+                            [[{{name}} provides professional|Our team delivers reliable|We offer expert]] [[electrical services|electrical solutions|electrical work]] [[for homes and businesses|for residential and commercial properties|for all your electrical needs]] [[with fast response times|with quality craftsmanship|with guaranteed satisfaction]] [[Emergency call outs available.|24/7 emergency services.|Same-day service available.]]
+                        </p>
+                        <a class="px-9 py-5 bg-zinc-900 hover:bg-white text-white hover:text-black border rounded-2xl justify-items-center md:justify-items-start gap-2.5 inline-flex" href="tel:{{phone}}">
+                            <h2 class="text-center text-xl font-normal leading-7">
+                                [[Call for a Free Quote|Call Us Today|Get a Free Estimate|Call Now]]
+                            </h2>
+                        </a>
+                        <h2 class="text-center text-xl font-normal leading-7">
+                        {{last}}    
+                        </h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        |
+
+        <!-- Variant 2 -->
+        <div class="py-12 px-6 mx-auto max-w-screen-xl lg:py-20 lg:px-5">
+            <div class="relative flex flex-col items-center text-center" id="hero-alt">
+                <div class="space-y-10">
+                    <h2 class="text-5xl font-semibold md:text-6xl">
+                        [[Your Trusted Local Electricians|Reliable Electrical Contractors|Certified Electrical Experts]] [[Serving {{address.city}}|Proudly Serving {{address.state}}|Available Across {{address.city}} and Beyond]]
+                    </h2>
+                    <p class="mt-6 mb-8 text-xl font-normal leading-7 sm:mb-12">
+                        [[{{name}} specializes in|We focus on|We handle]] [[residential and commercial electrical projects|complete electrical maintenance and repair|custom electrical installations]] [[with guaranteed satisfaction|delivered on time and within budget|by skilled technicians you can rely on.]]
+                    </p>
+                    <a class="px-10 py-5 bg-black hover:bg-white text-white hover:text-black border rounded-2xl inline-flex justify-center gap-3" href="tel:{{phone}}">
+                        <h2 class="text-center text-xl font-medium leading-7">
+                            [[Book Now|Get Estimate|Talk to an Expert|Schedule Service]]
+                        </h2>
+                    </a>
+                    <h2 class="text-center text-xl font-normal leading-7">
+                        {{last}}    
+                        </h2>
+                </div>
+            </div>
+        </div>
+
+        |
+
+        <!-- Variant 3 -->
+        <div class="py-10 px-5 mx-auto max-w-screen-xl lg:py-20 lg:px-4">
+            <div class="flex flex-col items-center text-center">
+                <div class="space-y-8">
+                    <h2 class="text-5xl font-bold md:text-6xl">
+                        [[Dependable Electrical Services|Top-Rated Electricians|Local Electrical Specialists]] [[Across {{address.city}}|You Can Count On|at Your Service]]
+                    </h2>
+                    <p class="text-xl mt-6 leading-7">
+                        [[From installations to repairs,|Whether it’s maintenance or upgrades,|No matter the project,]] [[{{name}} ensures quality results|our experts deliver precision work|we guarantee safe, efficient service]] [[every time.|for every customer.|that meets your standards.]]
+                    </p>
+                    <a class="px-9 py-5 bg-zinc-900 hover:bg-white text-white hover:text-black border rounded-2xl inline-flex justify-center gap-2.5" href="tel:{{phone}}">
+                        <h2 class="text-center text-xl font-normal leading-7">
+                            [[Request Quote|Book an Appointment|Call Us Today]]
+                        </h2>
+                    </a>
+                    <h2 class="text-center text-xl font-normal leading-7">
+                        {{last}}    
+                        </h2>
+                </div>
+            </div>
+        </div>
+        ]]
+
+        <Sponsors />
+        <Services />
+	</main>
+</MainLayout>

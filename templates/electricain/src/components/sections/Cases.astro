@@ -1,0 +1,45 @@
+---
+import Section from "./Section.astro";
+
+const cases = [
+  {
+    tag: "Commercial",
+    title: "Restaurant Rewire — [[30%|25%]] Energy Saving",
+    body: "Completed a full electrical rewiring for a local restaurant, [[improving safety and reducing|cutting]] energy costs by [[30%|25%]] and bringing the installation up to current BS 7671 standards.",
+  },
+  {
+    tag: "Office",
+    title: "Modern Lighting Upgrade",
+    body: "Installed a [[modern|full LED]] lighting system for a commercial office in {{location}}, [[enhancing workspace brightness|improving working conditions]] and lowering monthly energy bills.",
+  },
+  {
+    tag: "Emergency",
+    title: "Power Restored Within Hours",
+    body: "Provided [[24/7|same-day]] emergency response for a residential building, [[restoring full power|diagnosing and fixing the fault]] within hours and preventing further [[damage|disruption]].",
+  },
+];
+---
+
+<Section id="cases">
+  <div class="py-16 md:py-24">
+
+    <div class="text-center mb-12">
+      <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">Our Work</span>
+      <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-4">Case Studies</h2>
+      <p class="text-gray-500 max-w-xl mx-auto">
+        Real examples of [[trusted|certified]] electrical work delivered for homes and businesses [[across {{location}}|in {{location}} and surrounding areas]].
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-5">
+      {cases.map(c => (
+        <div class="border border-gray-200 rounded-2xl p-7 bg-white flex flex-col gap-3">
+          <span class="text-xs font-semibold text-[#1d4ed8] uppercase tracking-wider">{c.tag}</span>
+          <h3 class="text-lg font-medium text-zinc-900 leading-snug">{c.title}</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">{c.body}</p>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</Section>

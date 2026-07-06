@@ -1,0 +1,159 @@
+---
+import Section from "./Section.astro";
+import HeroImage from "../ui/heroimage.astro";
+import { SpintaxImagePreview } from "@repo/spintax-preview";
+
+import hero1 from "../../assets/pexels-aizat-ramlan-1291546-9679179.webp";
+import hero2 from "../../assets/pics/Electrician-1.webp";
+import hero3 from "../../assets/pics/pexels-danita-white-2147858101-33921996.webp";
+
+const heroImage = SpintaxImagePreview({
+  spintaxItem: [hero1, hero2, hero3],
+  previewItemIndex: 0,
+});
+---
+
+<!-- Trust Bar -->
+<div class="w-full bg-zinc-900 text-white text-sm py-2 px-4">
+  <div class="max-w-6xl mx-auto flex flex-wrap justify-center md:justify-between items-center gap-x-6 gap-y-1 text-center">
+    <span class="flex items-center gap-1.5">
+      <svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+      [[NICEIC Approved|Part P Registered|Fully Certified]] Contractor
+    </span>
+    <span class="flex items-center gap-1.5">
+      <svg class="w-4 h-4 text-yellow-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+      [[4.9|5.0|4.8]]/5 Star Rated — [[200+|150+|300+]] Reviews
+    </span>
+    <span class="flex items-center gap-1.5">
+      <svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      24/7 [[Emergency|Same-Day]] Response — {{city}} & Surrounding Areas
+    </span>
+    <span class="flex items-center gap-1.5">
+      <svg class="w-4 h-4 text-green-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+      [[Fully|Comprehensively]] Insured
+    </span>
+  </div>
+</div>
+
+<Section id="home">
+  <div class="relative flex flex-col md:flex-row items-center gap-8 py-10 md:py-16" id="hero">
+
+    <!-- LEFT: Copy + CTAs -->
+    <div class="order-1 md:order-1 flex flex-col justify-center md:w-6/12 space-y-6 text-center md:text-left">
+
+      <!-- Eyebrow label -->
+      <div class="inline-flex items-center justify-center md:justify-start gap-2">
+        <span class="h-px w-8 bg-[#1d4ed8]"></span>
+        <span class="text-[#1d4ed8] text-sm font-medium tracking-wide uppercase">
+          [[Your Local|Trusted|Certified]] Electrician — {{city}}
+        </span>
+      </div>
+
+      <!-- Main headline -->
+      <h1 class="text-4xl font-medium leading-tight md:text-5xl lg:text-6xl">
+        [[Certified|Licensed|Trusted|Professional]] [[Electrician|Electrical Contractor]] in
+        <span class="text-[#1d4ed8]">{{city}}</span>
+      </h1>
+
+      <!-- Sub-headline -->
+      <p class="text-lg font-normal leading-relaxed text-gray-600 md:pr-10">
+        [[Call|Contact|Reach]] {{name}} [[24/7|any time|around the clock]] for
+        [[fast, reliable|safe, efficient|expert]] electrical [[services|solutions|work]] in {{city}}, {{state}}.
+        [[Whether you need|From]] routine [[repairs|maintenance|installations]]
+        [[to|or]] [[urgent emergency|24-hour emergency|same-day]] call-outs —
+        our [[certified|qualified|licensed]] team [[arrives quickly|responds fast|is on call]] and [[gets the job done right|completes the work safely|delivers every time]].
+      </p>
+
+      <!-- CTAs -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+        <!-- Primary: click-to-call -->
+        <a
+          href="tel:{{phone}}"
+          class="inline-flex items-center justify-center gap-3 px-8 py-5 rounded-2xl text-white text-xl font-medium leading-none transition-all hover:opacity-90 active:scale-95 shadow-lg shadow-blue-200"
+          style="background-color: #1d4ed8;"
+        >
+          <svg class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/>
+          </svg>
+          [[Call Now|Phone Us|Ring Now]]: {{phone}}
+        </a>
+        <!-- Secondary: free quote -->
+        <a
+          href="#contact"
+          class="inline-flex items-center justify-center gap-2 px-8 py-5 rounded-2xl border border-zinc-900 bg-white text-black text-xl font-medium leading-none transition-all hover:bg-zinc-900 hover:text-white"
+        >
+          [[Free Quote|Get a Quote|Free Estimate]] →
+        </a>
+      </div>
+
+      <!-- Micro trust signals -->
+      <div class="flex flex-wrap justify-center md:justify-start gap-4 pt-2 text-sm text-gray-500">
+        <span class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-[#1d4ed8]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          No call-out fee
+        </span>
+        <span class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-[#1d4ed8]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          [[Free|No-obligation]] quotes
+        </span>
+        <span class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-[#1d4ed8]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          Workmanship guaranteed
+        </span>
+      </div>
+
+      <!-- Star review row -->
+      <div class="flex items-center justify-center md:justify-start gap-2 pt-1">
+        <div class="flex text-yellow-400">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        </div>
+        <span class="text-sm text-gray-600">
+          <strong>[[4.9|5.0|4.8]] out of 5</strong> — [[200+|150+|300+]] verified [[customer|client]] [[reviews|ratings]]
+        </span>
+      </div>
+
+      <!-- Stats row -->
+      <div class="flex flex-wrap justify-center md:justify-start gap-6 border-t border-gray-100 pt-6 mt-2">
+        <div class="text-center md:text-left">
+          <p class="text-2xl font-medium text-zinc-900">[[10+|15+|20+]]</p>
+          <p class="text-xs text-gray-500 uppercase tracking-wide">Years [[Experience|in Business]]</p>
+        </div>
+        <div class="text-center md:text-left">
+          <p class="text-2xl font-medium text-zinc-900">[[500+|1,000+|750+]]</p>
+          <p class="text-xs text-gray-500 uppercase tracking-wide">Jobs [[Completed|Done]] in {{city}}</p>
+        </div>
+        <div class="text-center md:text-left">
+          <p class="text-2xl font-medium text-zinc-900">[[60 min|90 min|45 min]]</p>
+          <p class="text-xs text-gray-500 uppercase tracking-wide">[[Emergency|Avg]] Response Time</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: Hero image + floating badge -->
+    <div class="order-2 md:order-2 relative flex items-center justify-center md:w-6/12">
+      <HeroImage
+        src={heroImage}
+        alt="[[Professional|Certified|Qualified]] electrician [[working|on-site|at work]] in {{city}}"
+        priority
+      />
+
+      <!-- Floating availability badge -->
+      <div class="absolute bottom-6 left-4 md:left-0 bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-3 border border-gray-100">
+        <span class="relative flex h-3 w-3">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75" style="animation-iteration-count:6"></span>
+          <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+        </span>
+        <div>
+          <p class="text-xs font-semibold text-zinc-900 leading-none">[[Available Now|On Call Now|Ready to Help]]</p>
+          <p class="text-xs text-gray-500 mt-0.5">[[Same-day|Today's]] slots in {{city}}</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</Section>

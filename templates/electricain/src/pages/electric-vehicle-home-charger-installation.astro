@@ -1,0 +1,414 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import { Image } from "astro:assets";
+import heroImg from "../assets/pics/car.webp";
+---
+
+<MainLayout title="EV Charger Installation {{location}} | Home Electric Vehicle Charging Setup" description="Certified electricians installing EV home chargers in {{location}}. Fast, smart, and regulation-compliant installs for all EV brands. Fixed pricing and full certification.">
+
+  <!-- HERO -->
+  <section slot="hero" class="pt-16 pb-0 px-4 mx-auto max-w-screen-xl lg:pt-24 lg:px-6">
+    <div class="grid md:grid-cols-2 gap-12 items-center pb-20 lg:pb-28">
+
+      <div>
+        <!-- Eyebrow -->
+        <div class="inline-flex items-center gap-2 mb-5">
+          <span class="h-px w-8 bg-[#1d4ed8]"></span>
+          <span class="text-[#1d4ed8] text-sm font-medium tracking-wide uppercase">{{name}} — {{location}}</span>
+        </div>
+
+        <h1 class="text-4xl md:text-5xl font-medium mb-5 leading-tight text-zinc-900">Electric Vehicle Charger Installation in {{location}} – Domestic Home Charging by Certified Electricians</h1>
+        <p class="text-lg mb-6 text-gray-500 leading-relaxed">We install domestic electric vehicle charging stations across {{location}}, helping homeowners charge safely, efficiently, and in full compliance with UK regulations. Whether you own a Tesla, BMW, Audi, or any other EV, our certified electricians provide fast, reliable, and future-ready charger installations tailored to your home. Most home EV chargers are installed within a short timeframe, often within two weeks from initial survey to completion. If you have private parking, such as a driveway or garage, installation is straightforward and does not require additional permissions.</p>
+
+        <!-- Star rating -->
+        <div class="flex items-center gap-2 mb-6">
+          <div class="flex text-yellow-400"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg></div>
+          <span class="text-sm text-gray-600"><strong>4.9 out of 5</strong> — 200+ verified reviews</span>
+        </div>
+
+        <!-- CTAs -->
+        <div class="flex flex-wrap gap-3 mb-6">
+          <a href="tel:{{phone}}" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl text-white text-lg font-medium transition-all hover:opacity-90 active:scale-95 shadow-lg shadow-blue-200" style="background-color: #1d4ed8;">
+            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg> Call Now: {{phone}}
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 rounded-2xl border border-zinc-900 bg-white text-zinc-900 text-lg font-medium transition-all hover:bg-zinc-900 hover:text-white">
+            Free Quote →
+          </a>
+        </div>
+
+        <!-- Micro trust -->
+        <div class="flex flex-wrap gap-4 text-sm text-gray-500">
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> No call-out fee</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Free quotes</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Workmanship guaranteed</span>
+        </div>
+      </div>
+
+      <!-- Image: gradient stats + available badge -->
+      <div class="hidden md:block relative rounded-2xl overflow-hidden">
+        <Image
+          src={heroImg}
+          alt="Electric Vehicle Charger Installation in {{location}} – Domestic Home Charging by Certified Electricians"
+          class="w-full h-[460px] object-cover"
+          loading="eager"
+          fetchpriority="high"
+          widths={[460, 800, 1200]}
+          sizes="(max-width: 768px) 0px, (max-width: 1280px) 50vw, 640px"
+        />
+        <!-- Gradient stats overlay -->
+        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/65 to-transparent p-6">
+          <div class="flex justify-around">
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">10+</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Years Exp.</p>
+            </div>
+            <div class="w-px bg-white/20 self-stretch"></div>
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">500+</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Jobs in {{location}}</p>
+            </div>
+            <div class="w-px bg-white/20 self-stretch"></div>
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">60 min</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Response</p>
+            </div>
+          </div>
+        </div>
+        <!-- Available Now badge -->
+        <div class="absolute top-4 right-4 bg-white rounded-xl shadow-lg px-3 py-2 flex items-center gap-2 border border-gray-100">
+          <span class="relative flex h-2.5 w-2.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
+          </span>
+          <span class="text-xs font-semibold text-zinc-900">Available Now</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="py-5 px-4 bg-zinc-900">
+    <div class="max-w-screen-xl mx-auto">
+      <div class="flex flex-wrap justify-center md:justify-between items-center gap-x-8 gap-y-3">
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> NICEIC Approved Contractor</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> BS 7671 18th Edition</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Part P Building Regs</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Fully Insured &amp; Certified</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE (3 feature cards) -->
+  <section class="py-14 px-4">
+    <div class="max-w-screen-xl mx-auto grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">Fast Response in {{location}}</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">60-minute emergency response. Same-day appointments available across {{location}} and surrounding areas.</p>
+      </div>
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">NICEIC Certified &amp; Compliant</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">All work is Part P compliant, fully certified, and Building Regs notified. Every job comes with a completion certificate.</p>
+      </div>
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">Fixed-Price, No Surprises</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">Transparent quotes before any work begins. No hidden costs, no call-out fee. Just honest pricing from {{name}}.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="pb-16 px-4">
+    <div class="max-w-4xl mx-auto service-content">
+      <p>All installations are carried out by a qualified electrician to ensure compliance with safety standards and legal requirements.</p><p>This is a standalone service offered under our main Electricians {{location}} business, providing a one stop shop for EV charger installation and related home energy solutions.</p><h3>Professional EV Charger Installation in {{location}}</h3><p>We provide:</p><ul><li><p>Home EV charger installations for all brands</p></li><li><p>Comprehensive installation service, covering everything from initial assessment to final setup</p></li><li><p>Wall-mounted and pedestal options</p></li><li><p>Tethered and untethered charger models</p></li><li><p>Installation of 7kW and 22kW chargers (single &amp; 3-phase)</p></li><li><p>Secure mounting and configuration of the charging unit for optimal performance</p></li><li><p>Smart charger setup and mobile app pairing</p></li><li><p>Load balancing and surge protection</p></li><li><p>Assessment and fulfillment of all installation requirements, including electrical and technical prerequisites</p></li><li><p>Safety checks and electrical certification</p></li></ul><p>All work is completed by certified electricians with experience in domestic EV charger setups.</p><h3>Home Charging Benefits</h3><p>Choosing home EV charger installation brings a host of advantages for electric vehicle owners, making the switch to electric cars even more rewarding. With a dedicated home EV charger, you can enjoy the convenience of charging your electric vehicle overnight or whenever it suits your schedule, eliminating the need to rely on public charging points. This not only saves time but also ensures your car is always ready for your next journey.</p><p>One of the biggest benefits of home charging is the significant reduction in fuel costs. Charging an electric car at home is often up to five times cheaper than using public charging stations, especially when you take advantage of off-peak electricity rates. Many energy suppliers, such as Octopus Energy, offer EV-friendly tariffs like Intelligent Octopus, which allow you to charge your vehicle at the lowest possible rates. By monitoring your energy usage and scheduling charging sessions during off-peak hours, you can save up to £10 per full charge—adding up to hundreds of pounds in annual savings.</p><p>Home EV charger installation also opens the door to smart features that enhance your charging experience. Most modern chargers come equipped with Wi-Fi connectivity, enabling you to control and monitor charging sessions through smartphone apps. These smart features let you track energy usage, set charging schedules, and even integrate with your smart home system for maximum efficiency. If you have solar panels, some chargers can use solar energy to power your electric vehicle, further reducing your reliance on the grid and lowering your carbon footprint.</p><p>To install an EV charger at home, you’ll typically need off street parking and a suitable electricity meter. The installation process usually starts with a home survey to assess your property’s electrical setup and determine the best charger location. Most UK homes are suitable for a standard installation, which can be completed in just a few hours. For properties with more complex requirements, such as longer cable runs or unique charger locations, an enhanced installation may be necessary, which could involve additional costs.</p><p>Government grants, like the OZEV grant, are available to help offset the installation cost, with up to £350 available for eligible homeowners. By combining these grants with EV-friendly energy tariffs, you can maximise your savings and make the transition to electric vehicles even more affordable.</p><p>In summary, home EV charger installation offers unmatched convenience, lower charging costs, and the ability to optimise your energy usage. With smart features, compatibility with solar panels, and support from government grants, installing a home EV charger is a smart investment for anyone looking to save money, reduce their environmental impact, and enjoy the full benefits of electric vehicle ownership.</p><h3>Compatible Charger Brands We Install</h3><p>We work with all major home EV charger brands:</p><ul><li><p>Ohme</p></li><li><p>Pod Point</p></li><li><p>Hypervolt</p></li><li><p>Wallbox</p></li><li><p>MyEnergi Zappi</p></li><li><p>EO Charging</p></li><li><p>Andersen EV</p></li><li><p>Tesla Wall Connector</p></li></ul><p>When recommending a charger, we consider the charging cable length and type to ensure compatibility with your parking setup. All chargers come with high-quality cables, with options for different lengths to suit your installation needs. We also check compatibility with your consumer unit to ensure safe and efficient operation.</p><p>We’ll help you choose the right model based on your EV, usage patterns, and home supply.</p><h3>Installation Process: What to Expect</h3><ol><li><p><strong>Free Site Assessment or Photos</strong> – We assess location, cable route, fuse board condition, and earthing. The site assessment includes discussing your desired location for the charger to ensure convenience and safety. The installer will also handle any necessary notifications or approvals with the distribution network operator before installation.</p></li><li><p><strong>Quote &amp; Charger Selection</strong> – Transparent quote based on charger brand and cable run.</p></li><li><p><strong>Pre-Installation Checks</strong> – Load capacity, circuit protection, and bonding verified.</p></li><li><p><strong>Installation Day</strong> – Usually completed within 3–5 hours. Most installs are completed in a single day by a professional team.</p></li><li><p><strong>Testing &amp; Certification</strong> – Functional and safety testing with EIC issued. The charger is installed at your desired location, with all safety and regulatory checks completed.</p></li><li><p><strong>App Setup &amp; Demo</strong> – Help with smart charger app setup where applicable.</p></li></ol><p>Installations are scheduled quickly, often within 3–5 working days. Planning permission is rarely required, but will be checked if your property is listed or in a conservation area.</p><h3>Location Options for Charger Placement</h3><ul><li><p>Driveways and external walls</p></li><li><p>Internal garages or carports</p></li><li><p>Side alleys or garden walls</p></li><li><p>Detached garages (subject to cable routing)</p></li></ul><p>Easy access to your parking space is essential for convenient charging, especially for those without off-street parking or in shared residential settings.</p><p>We use safe cable routing with surface-mount or concealed conduit options depending on property layout. All necessary cabling is included in the installation, ensuring a safe and tidy setup regardless of charger location.</p><h3>UK Compliance &amp; Certification</h3><p>Every EV charger installation is fully compliant with:</p><ul><li><p>BS 7671 (IET Wiring Regulations)</p></li><li><p>Part P of the Building Regulations</p></li><li><p>The Electrical Vehicles (Smart Charge Points) Regulations 2021</p></li><li><p>OZEV grant and EVHS standards (where applicable)</p></li></ul><p>Eligibility criteria for government grants, such as the OZEV EV chargepoint grant, are reviewed during the process to ensure you qualify for available financial support. All installed chargers meet the latest ev chargepoint regulations and standards.</p><p>You’ll receive:</p><ul><li><p>Electrical Installation Certificate (EIC)</p></li><li><p>Building Control notification (if required)</p></li><li><p>Manufacturer warranty documentation</p></li></ul><h3>Smart Charging Features</h3><p>We install chargers with advanced capabilities, including:</p><ul><li><p>Scheduled charging to use off-peak energy tariffs</p></li><li><p>Mobile app control and live usage tracking</p></li><li><p>Dynamic load balancing to avoid overloads</p></li><li><p>PV and solar integration (Zappi, Wallbox, etc.)</p></li><li><p>Voice control and smart home integration</p></li></ul><p>Smart home charge integration allows seamless control of your EV charging alongside other smart devices.</p><p>A reliable home wi fi connection is recommended for full access to smart features and remote management.</p><p>Our chargers are compatible with a wide range of energy supplier tariffs, allowing you to optimize charging costs.</p><p>We help you optimise usage for cost savings and sustainability.</p><h3>EV Charger Installation Costs {{location}}</h3><p>Pricing varies based on charger model, cable length, and install complexity:</p><table style="min-width: 50px"><colgroup><col style="min-width: 25px"><col style="min-width: 25px"></colgroup><tbody><tr><th colspan="1" rowspan="1"><p>Installation Type</p></th><th colspan="1" rowspan="1"><p>Guide Price (Incl. VAT)</p></th></tr><tr><td colspan="1" rowspan="1"><p>Standard Install (Up to 10m cable)</p></td><td colspan="1" rowspan="1"><p>From £899</p></td></tr><tr><td colspan="1" rowspan="1"><p>Longer Cable Run / Non-Standard Setup</p></td><td colspan="1" rowspan="1"><p>From £1,100</p></td></tr><tr><td colspan="1" rowspan="1"><p>Detached Garage / Trenching Required</p></td><td colspan="1" rowspan="1"><p>Quoted after survey</p></td></tr></tbody></table><p>All quotes include labour, materials, certification, and charger unit (unless supplied).</p><p>If your property requires a complex installation or a more complex installation than standard, there may be an additional cost, which will be quoted after a site survey.</p><hr><p><strong>How much does it cost to charge an electric vehicle at home?</strong><br>The cost to charge your EV depends on your battery size, electricity rates, and usage. Using off-peak energy tariffs or smart charging can help reduce your overall cost to charge.</p><p>Flexible pay options are available to help you spread the cost of installation.</p><h3>Property Types We Cover</h3><ul><li><p>Detached and semi-detached houses</p></li><li><p>Bungalows and flats (with parking rights)</p></li><li><p>New build homes</p></li><li><p>Rental properties (with landlord consent)</p></li></ul><p>Flat owners may require building management consent to install an EV home charger, but they can benefit from government grants such as OZEV to help with installation costs.</p><p>EV home charging solutions are available for a wide range of property types, including those with unique access needs.</p><p>We also offer advice for landlords looking to install chargers for tenants.</p><h3>Why Choose Us for EV Charger Installation in {{location}}?</h3><ul><li><p>Certified and experienced electricians</p></li><li><p>Compatible with all EVs and charger brands</p></li><li><p>Supplies and installs a wide range of EV chargers to suit all needs</p></li><li><p>Fast scheduling and tidy installation</p></li><li><p>Local {{location}}-based team</p></li><li><p>Transparent quotes and no hidden fees</p></li><li><p>Full refund available if you decide not to proceed after the initial survey or consultation</p></li><li><p>Fully insured, documented, and guaranteed work</p></li></ul><p>We’re committed to making EV ownership simple, safe, and efficient.</p><h2>Request an EV Charger Installation in {{location}}</h2><p>Book your home EV charger installation today. Get a fixed quote, compliance certificate, and expert guidance.</p><p><strong>Call {{phone}}</strong> or request a callback.</p>
+    </div>
+  </section>
+
+  <!-- MID-PAGE CTA STRIP -->
+  <section class="py-12 px-4" style="background-color: #1d4ed8;">
+    <div class="max-w-screen-xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="text-white font-semibold text-xl mb-1">Ready to book in {{location}}?</p>
+        <p class="text-white text-sm">Same-day service available — no call-out fee — NICEIC certified</p>
+      </div>
+      <a href="tel:{{phone}}" class="flex-shrink-0 inline-flex items-center gap-3 px-8 py-4 bg-white text-[#1d4ed8] rounded-2xl font-semibold text-lg hover:bg-blue-50 transition-colors">
+        <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg> Call Now: {{phone}}
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 px-4">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12">
+        <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">FAQs</span>
+        <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-4">Common Questions</h2>
+        <p class="text-gray-500 text-base">
+          Still have questions? Call us on
+          <a href="tel:{{phone}}" class="text-[#1d4ed8] font-medium hover:underline">{{phone}}</a>.
+        </p>
+      </div>
+      <div class="flex flex-col gap-3">
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do I need off-street parking to install a home EV charger?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. To install a home EV charger legally and safely, you must have off-street parking such as a driveway or garage. This ensures cables do not cross public footpaths, which is prohibited for safety reasons.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How long does it take to install a home EV charger?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Most installations take 3–5 hours. Standard installations are completed in a single visit, while non-standard setups with long cable runs, trenching, or garage feeds may take longer. Installation is typically scheduled within 3–5 working days after survey.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What power supply do I need for an EV charger?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Most UK homes use single-phase supply, which supports a 7kW charger. Properties with three-phase supply can support 11kW or 22kW chargers. We assess your supply during the pre-installation survey.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Will installing an EV charger increase my electricity usage?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Charging an EV adds to electricity usage, but smart chargers help reduce costs by scheduling charging during cheaper off-peak rates. Many homeowners pay as little as £5–£7 for a full charge using EV-friendly tariffs.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do I need permission to install an EV charger?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">In most cases, no planning permission is required. Exceptions include listed buildings, conservation areas, and properties with restricted external changes. We check this during the survey.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can I use my existing outdoor socket to charge an EV?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">You can use a 3-pin plug occasionally, but it is slow and not recommended for daily use. Dedicated home chargers are safer, faster, and compliant with Smart Charge Point Regulations.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How fast will my car charge at home?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">A standard 7kW charger adds around 20–30 miles of range per hour. Three-phase 22kW chargers add significantly more, but require compatible supply and vehicle support.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What is the difference between a tethered and untethered charger?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Tethered chargers have a built-in charging cable for convenience. Untethered chargers allow you to attach your own cable, offering a cleaner look and compatibility with future vehicle types.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do you install Tesla home chargers?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. We install the Tesla Wall Connector along with all major brands, providing full setup, configuration, and integration with Tesla’s app.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Will my existing fuse board need upgrading?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Possibly. Older consumer units may not have capacity for an EV charger. We check load availability, RCD protection, bonding, and surge protection during the assessment. If required, we upgrade the consumer unit before installation.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What is load balancing and do I need it?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Load balancing prevents your home’s electrical system from being overloaded when multiple appliances are running. It automatically adjusts charger power to stay within safe limits. It is essential for many installations.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can the charger work with solar panels?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. Brands like Zappi and Wallbox can use surplus solar energy to charge your EV. This greatly reduces home charging costs and carbon footprint.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How much does it cost to charge an electric vehicle at home?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">A full charge typically costs between £5 and £15 depending on your tariff and battery size. Using off-peak tariffs can reduce the cost significantly.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What government grants are available?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">The OZEV grant provides up to £350 toward installation for eligible homeowners, renters, and flat owners. We assess eligibility and help with application if applicable.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do you provide certification after installation?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. You receive an Electrical Installation Certificate (EIC) and we complete Building Control notification where required. Documentation is suitable for insurance, warranties, and compliance.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What happens if my charger stops working later?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">We provide diagnostic support, repairs, and warranty assistance. Many faults are resolved remotely via the charger app or internal software.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="py-16 px-4" id="contact">
+    <div class="max-w-screen-xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+
+        <div>
+          <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">Get in Touch</span>
+          <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-5">Contact {{name}}</h2>
+          <p class="text-gray-500 leading-relaxed mb-8">Need an electrician in {{location}}? Get in touch for a free, no-obligation quote. We respond same-day to all enquiries.</p>
+          <div class="flex flex-col gap-5">
+            <a href="tel:{{phone}}" class="flex items-center gap-4 group">
+              <span class="w-11 h-11 rounded-xl bg-zinc-100 group-hover:bg-[#1d4ed8] flex items-center justify-center transition-colors flex-shrink-0">
+                <svg class="w-5 h-5 text-zinc-600 group-hover:text-white transition-colors" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-gray-400 mb-0.5">Phone</p>
+                <p class="text-zinc-900 font-medium">{{phone}}</p>
+              </div>
+            </a>
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-zinc-100 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-gray-400 mb-0.5">Address</p>
+                <p class="text-zinc-900 font-medium">{{street}}, {{location}}, {{postcode}}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-zinc-900 rounded-2xl p-8 md:p-10 text-white">
+          <h3 class="text-2xl font-medium mb-2">Book a Free Quote</h3>
+          <p class="text-zinc-400 text-sm mb-6">Available 24/7 — no call-out fee — same-day response across {{location}}.</p>
+          <div class="flex flex-col gap-3">
+            <a href="tel:{{phone}}" class="w-full text-center py-3.5 rounded-xl bg-[#1d4ed8] text-white font-medium hover:opacity-90 transition-opacity">
+              Call Now: {{phone}}
+            </a>
+          </div>
+          <div class="mt-6 pt-6 border-t border-zinc-800 flex flex-wrap gap-4">
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> No call-out fee</span>
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> NICEIC Approved</span>
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Workmanship guaranteed</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</MainLayout>
+
+<style>
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary { list-style: none; }
+  details[open] .faq-chevron { transform: rotate(180deg); }
+  .faq-chevron { transition: transform 0.2s ease; }
+</style>

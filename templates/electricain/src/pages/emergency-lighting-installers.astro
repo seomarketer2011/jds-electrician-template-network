@@ -1,0 +1,426 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import { Image } from "astro:assets";
+import heroImg from "../assets/pics/Electrician-1.webp";
+---
+
+<MainLayout title="Emergency Lighting Installation {{location}} | Certified BS 5266 Installers" description="Professional emergency lighting installation in {{location}} for offices, shops, and residential buildings. Compliant with BS 5266 and fire safety law. Certified and fully documented.">
+
+  <!-- HERO -->
+  <section slot="hero" class="pt-16 pb-0 px-4 mx-auto max-w-screen-xl lg:pt-24 lg:px-6">
+    <div class="grid md:grid-cols-2 gap-12 items-center pb-20 lg:pb-28">
+
+      <div>
+        <!-- Eyebrow -->
+        <div class="inline-flex items-center gap-2 mb-5">
+          <span class="h-px w-8 bg-[#1d4ed8]"></span>
+          <span class="text-[#1d4ed8] text-sm font-medium tracking-wide uppercase">{{name}} — {{location}}</span>
+        </div>
+
+        <h1 class="text-4xl md:text-5xl font-medium mb-5 leading-tight text-zinc-900">Emergency Lighting Installation {{location}} – Certified Systems for Commercial &amp; Residential Safety</h1>
+        <p class="text-lg mb-6 text-gray-500 leading-relaxed">We provide professional emergency lighting installation services in {{location}}, ensuring businesses, landlords, and property managers—including commercial properties—meet legal safety requirements with fully certified systems. Whether you’re upgrading existing lighting or installing a new system, we design and fit emergency lighting that protects occupants and ensures full compliance with UK fire safety laws and building regulations. All work is certified to meet industry and legal standards.</p>
+
+        <!-- Star rating -->
+        <div class="flex items-center gap-2 mb-6">
+          <div class="flex text-yellow-400"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg></div>
+          <span class="text-sm text-gray-600"><strong>4.9 out of 5</strong> — 200+ verified reviews</span>
+        </div>
+
+        <!-- CTAs -->
+        <div class="flex flex-wrap gap-3 mb-6">
+          <a href="tel:{{phone}}" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl text-white text-lg font-medium transition-all hover:opacity-90 active:scale-95 shadow-lg shadow-blue-200" style="background-color: #1d4ed8;">
+            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg> Call Now: {{phone}}
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 rounded-2xl border border-zinc-900 bg-white text-zinc-900 text-lg font-medium transition-all hover:bg-zinc-900 hover:text-white">
+            Free Quote →
+          </a>
+        </div>
+
+        <!-- Micro trust -->
+        <div class="flex flex-wrap gap-4 text-sm text-gray-500">
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> No call-out fee</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Free quotes</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Workmanship guaranteed</span>
+        </div>
+      </div>
+
+      <!-- Image: gradient stats + available badge -->
+      <div class="hidden md:block relative rounded-2xl overflow-hidden">
+        <Image
+          src={heroImg}
+          alt="Emergency Lighting Installation {{location}} – Certified Systems for Commercial &amp; Residential Safety"
+          class="w-full h-[460px] object-cover"
+          loading="eager"
+          fetchpriority="high"
+          widths={[460, 800, 1200]}
+          sizes="(max-width: 768px) 0px, (max-width: 1280px) 50vw, 640px"
+        />
+        <!-- Gradient stats overlay -->
+        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/65 to-transparent p-6">
+          <div class="flex justify-around">
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">10+</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Years Exp.</p>
+            </div>
+            <div class="w-px bg-white/20 self-stretch"></div>
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">500+</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Jobs in {{location}}</p>
+            </div>
+            <div class="w-px bg-white/20 self-stretch"></div>
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">60 min</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Response</p>
+            </div>
+          </div>
+        </div>
+        <!-- Available Now badge -->
+        <div class="absolute top-4 right-4 bg-white rounded-xl shadow-lg px-3 py-2 flex items-center gap-2 border border-gray-100">
+          <span class="relative flex h-2.5 w-2.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
+          </span>
+          <span class="text-xs font-semibold text-zinc-900">Available Now</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="py-5 px-4 bg-zinc-900">
+    <div class="max-w-screen-xl mx-auto">
+      <div class="flex flex-wrap justify-center md:justify-between items-center gap-x-8 gap-y-3">
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> NICEIC Approved Contractor</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> BS 7671 18th Edition</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Part P Building Regs</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Fully Insured &amp; Certified</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE (3 feature cards) -->
+  <section class="py-14 px-4">
+    <div class="max-w-screen-xl mx-auto grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">Fast Response in {{location}}</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">60-minute emergency response. Same-day appointments available across {{location}} and surrounding areas.</p>
+      </div>
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">NICEIC Certified &amp; Compliant</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">All work is Part P compliant, fully certified, and Building Regs notified. Every job comes with a completion certificate.</p>
+      </div>
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">Fixed-Price, No Surprises</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">Transparent quotes before any work begins. No hidden costs, no call-out fee. Just honest pricing from {{name}}.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="pb-16 px-4">
+    <div class="max-w-4xl mx-auto service-content">
+      <p>This is a dedicated secondary service under our main Electricians {{location}} offering.</p><h3>Introduction to Emergency Lighting Systems</h3><p>Emergency lighting systems are an essential part of any building’s fire safety strategy, designed to provide reliable illumination when normal lighting fails due to a power failure or emergency situation. These lighting systems automatically activate during emergencies, ensuring that escape routes, stairwells, and exits remain visible and accessible. Emergency lighting installations are not just a best practice—they are a legal requirement in most commercial and residential buildings, helping to safeguard occupants and support safe evacuation procedures. By providing a dependable source of light during critical moments, emergency lighting systems play a vital role in preventing accidents and ensuring that everyone can exit the building safely, even in the most challenging circumstances.</p><hr><h3>Complete Emergency Lighting Services in {{location}}</h3><p>We install and maintain:</p><ul><li><p>Emergency escape route lighting (a type of emergency escape lighting and escape lighting)</p></li><li><p>Open area (anti-panic) lighting</p></li><li><p>High-risk task area lighting</p></li><li><p>Maintained and non-maintained lighting systems</p></li><li><p>Standalone and central battery systems</p></li><li><p>LED emergency bulkheads, battens, and downlights</p></li><li><p>Twin-spot floodlights for large spaces</p></li><li><p>Recessed and surface-mounted emergency fittings</p></li></ul><p>Each system is designed to comply with building layout, occupancy risk, and safety regulations. Communal areas such as lobbies and shared corridors are prioritized for emergency escape lighting to ensure safe evacuation.</p><h3>Who Needs Emergency Lighting?</h3><p>Our emergency lighting services are essential for:</p><ul><li><p>Commercial buildings with public access</p></li><li><p>Offices and shared workspaces</p></li><li><p>Shops, supermarkets, and retail units</p></li><li><p>HMOs and multi-let residential blocks</p></li><li><p>Apartment buildings with shared stairwells or corridors</p></li><li><p>Restaurants, pubs, hotels, and guesthouses</p></li><li><p>Care homes, medical clinics, and schools</p></li><li><p>Warehouses, workshops, and storage units</p></li></ul><p>Our service is trusted by both public and private sector clients for compliance and safety.</p><p>If your property has escape routes or areas that become unsafe during a power cut, emergency lighting is not optional—it’s mandatory.</p><h3>UK Legal Requirements and Compliance</h3><p>We design and install systems in line with:</p><ul><li><p>BS 5266-1:2016 Emergency Lighting Code of Practice</p></li><li><p>BS EN 1838 for lighting performance and illumination levels</p></li><li><p>The Regulatory Reform (Fire Safety) Order 2005</p></li><li><p>Health and Safety at Work etc. Act 1974</p></li><li><p>Local Authority Building Control (LABC) guidance</p></li><li><p>Fire Risk Assessment requirements</p></li><li><p>Compliance with emergency lighting regulations and Building Regulations to ensure all installations meet current legal standards</p></li></ul><p>Our team issues:</p><ul><li><p>Commissioning certificates</p></li><li><p>Emergency lighting logbooks</p></li><li><p>Testing schedules and asset registers</p></li><li><p>EIC or MEIWC for associated electrical work</p></li></ul><p>All systems are designed and installed by qualified emergency lighting engineers to guarantee compliance and safety.</p><h3>Benefits of Emergency Lighting Installations</h3><p>Investing in emergency lighting installations offers a wide range of benefits for building owners, managers, and occupants. First and foremost, emergency lighting enhances fire safety by providing a clear, illuminated path to safety during power outages, fires, or other emergency situations. This reduces the risk of trips, falls, and confusion, helping people to evacuate quickly and safely. Emergency lighting is also a legal requirement under regulatory reform fire safety orders, ensuring that your building remains compliant with current legislation. In addition, well-designed emergency lighting installations help to minimize panic and anxiety during emergencies, offering reassurance and guidance when it’s needed most. Finally, by maintaining visibility throughout the building, emergency lighting can help prevent damage to property and equipment during power failures, supporting overall safety and security.</p><hr><h3>Installation Process – Step-by-Step</h3><p>The emergency lighting installation process is a structured approach designed to ensure compliance with safety standards and minimize disruption to your business.</p><ol><li><p><strong>Initial Consultation</strong> – We gather site details and use floor plans or perform a physical walk-through.</p></li><li><p><strong>Design Survey</strong> – Mapping escape routes, stairwells, exit signage, and risk areas.</p></li><li><p><strong>System Specification</strong> – Selection of fitting types, spacing, battery duration, and choosing a suitable system tailored to your building’s specific needs.</p></li><li><p><strong>Quote Approval</strong> – Transparent costs including labour, equipment, and testing.</p></li><li><p><strong>Installation</strong> – Installing emergency lighting is scheduled with minimal disruption and carried out in accordance with safety standards; often completed in 1–2 days.</p></li><li><p><strong>Commissioning &amp; Handover</strong> – System tested under mains failure; documentation supplied.</p></li></ol><p>We work alongside your fire safety consultant or facilities manager where required.</p><h3>Types of Emergency Lighting Systems</h3><ul><li><p><strong>Maintained Emergency</strong> – These fittings operate continuously and stay lit during power loss (used in public buildings like cinemas, venues, or hospitals). Maintained emergency fittings provide reliable illumination both during normal operation and in the event of a power failure.</p></li><li><p><strong>Non Maintained Fittings</strong> – These fittings are usually off during normal operation and only activate when power fails (common in offices and stairwells). Their batteries are continuously charged to ensure they are ready to provide emergency lighting when needed.</p></li><li><p><strong>Sustained</strong> – Dual-lamp units that switch from mains to battery.</p></li><li><p><strong>Self-Contained (Single Point)</strong> – Each fitting has a built-in battery for ease of installation.</p></li><li><p><strong>Central Battery Systems</strong> – One location powers multiple lights; ideal for large buildings with maintenance access.</p></li><li><p><strong>Standby Lighting</strong> – Standby lighting is designed to allow normal activities to continue with minimal interruption during a power outage, unlike emergency escape lighting, which is specifically for safe evacuation and is a legal requirement.</p></li></ul><p>Most emergency lighting systems are designed to operate for a minimum of three hours during a power failure.</p><p>We recommend the right solution based on usage, building type, access, and ongoing maintenance capabilities.</p><h3>Fitting Types and Placement Options</h3><p>We supply and install all emergency lights supplied in compliance with safety standards:</p><ul><li><p>Bulkhead emergency lights</p></li><li><p>Twin spotlights for large open areas</p></li><li><p>Emergency downlights for aesthetic ceiling finishes</p></li><li><p>Exit boxes with directional arrows to mark emergency exits</p></li><li><p>Decorative recessed emergency signage for emergency exit identification</p></li><li><p>High-output floodlights for loading bays or warehouses</p></li></ul><p>We install fittings in:</p><ul><li><p>Corridors, exit routes and escape routes</p></li><li><p>Stairwells and fire exits</p></li><li><p>Toilets and windowless rooms</p></li><li><p>Plant rooms and electrical cupboards</p></li><li><p>Lifts and underground parking garages</p></li></ul><h3>Smart Control &amp; Automation</h3><p>For large sites or modern buildings, we offer:</p><ul><li><p><strong>Self-Test Emergency Lighting</strong> – Units auto-test monthly and indicate faults via LED status.</p></li><li><p><strong>Addressable Systems (DALI)</strong> – Central monitoring and remote diagnostics.</p></li><li><p><strong>Timeclock Integration</strong> – Linked to building hours for functional and energy optimisation.</p></li><li><p><strong>BMS Compatibility</strong> – Integration with fire and building management systems.</p></li><li><p><strong>Remote Access Monitoring</strong> – Cloud-based platforms for multi-site compliance.</p></li></ul><p>These reduce manual testing time and streamline facility management.</p><hr><h3>Testing, Maintenance &amp; Legal Documentation</h3><p>We offer contract-based or ad-hoc maintenance services for emergency lighting, ensuring your systems are always compliant and operational:</p><ul><li><p>Monthly function test (flick test) as part of emergency lighting testing</p></li><li><p>Annual 3-hour full duration test to verify battery capacity and system reliability</p></li><li><p>Battery replacement and fault diagnosis</p></li><li><p>Test key switch installation</p></li><li><p>Digital and paper logbooks</p></li><li><p>Certificate renewals</p></li></ul><p>Regular inspections and regular maintenance are essential to ensure your emergency lighting systems remain compliant, reliable, and safe.</p><p>Under UK law, monthly emergency lighting testing is a legal requirement and must be logged. We handle this for you.</p><h3>Certifications and Registrations for Emergency Lighting Installers</h3><p>Choosing the right professionals for your emergency lighting installation is crucial for ensuring both safety and compliance. Qualified emergency lighting installers should hold recognized certifications such as ISO 9001 for quality management and BAFE registration for fire safety competence. These credentials demonstrate a commitment to high standards in the design, installation, and maintenance of emergency lighting systems. Installers must also be fully trained in electrical safety and up-to-date with the latest British Standards and the Regulatory Reform (Fire Safety) Order 2005. By working with certified and registered experts, you can be confident that your emergency lighting systems will function correctly in emergency situations, meet all legal requirements, and provide reliable protection for your building and its occupants.</p><h3>Emergency Lighting Installation Costs {{location}}</h3><p>Project cost depends on system size, fitting count, access, and building use. Pricing includes the supply and installation of each emergency light. Examples:</p><table style="min-width: 50px"><colgroup><col style="min-width: 25px"><col style="min-width: 25px"></colgroup><tbody><tr><th colspan="1" rowspan="1"><p>Installation Type</p></th><th colspan="1" rowspan="1"><p>Guide Price (Excl. VAT)</p></th></tr><tr><td colspan="1" rowspan="1"><p>Basic System (Up to 5 Lights)</p></td><td colspan="1" rowspan="1"><p>From £750</p></td></tr><tr><td colspan="1" rowspan="1"><p>Small Commercial Unit (10–15 Lights)</p></td><td colspan="1" rowspan="1"><p>From £1,200–£1,800</p></td></tr><tr><td colspan="1" rowspan="1"><p>Medium/Large Sites (20+ Lights)</p></td><td colspan="1" rowspan="1"><p>Quoted after survey</p></td></tr><tr><td colspan="1" rowspan="1"><p>Self-Test or DALI System</p></td><td colspan="1" rowspan="1"><p>From £1,500+ depending on integration</p></td></tr></tbody></table><p>All installations include testing, certificates, and fitting schedules.</p><h3>Why Choose Us for Emergency Lighting in {{location}}?</h3><ul><li><p>NICEIC/NAPIT approved engineers</p></li><li><p>Detailed compliance-led design approach</p></li><li><p>Fast turnaround for urgent upgrades or fire officer requests</p></li><li><p>Supply and install service for all emergency lighting types</p></li><li><p>Maintenance plans and asset tagging</p></li><li><p>Trusted by landlords, schools, and businesses across {{location}}</p></li></ul><p>We help you reduce risk, meet regulations, and ensure occupant safety.</p><hr><h2>Book Emergency Lighting Installation in {{location}}</h2><p>Book a site visit with our certified electricians in {{location}} to install or upgrade your emergency lighting system.</p><p><strong>Call {{phone}}</strong> or request a callback.</p><p>For general electrical services, visit our Electricians {{location}} page.</p>
+    </div>
+  </section>
+
+  <!-- MID-PAGE CTA STRIP -->
+  <section class="py-12 px-4" style="background-color: #1d4ed8;">
+    <div class="max-w-screen-xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="text-white font-semibold text-xl mb-1">Ready to book in {{location}}?</p>
+        <p class="text-white text-sm">Same-day service available — no call-out fee — NICEIC certified</p>
+      </div>
+      <a href="tel:{{phone}}" class="flex-shrink-0 inline-flex items-center gap-3 px-8 py-4 bg-white text-[#1d4ed8] rounded-2xl font-semibold text-lg hover:bg-blue-50 transition-colors">
+        <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg> Call Now: {{phone}}
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 px-4">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12">
+        <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">FAQs</span>
+        <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-4">Common Questions</h2>
+        <p class="text-gray-500 text-base">
+          Still have questions? Call us on
+          <a href="tel:{{phone}}" class="text-[#1d4ed8] font-medium hover:underline">{{phone}}</a>.
+        </p>
+      </div>
+      <div class="flex flex-col gap-3">
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Is emergency lighting a legal requirement?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. Most commercial buildings, HMOs, multi-occupancy residential blocks, and public-access premises must have compliant emergency lighting under the Regulatory Reform (Fire Safety) Order 2005 and BS 5266. If people need to escape safely during a power failure, emergency lighting is mandatory.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How long should emergency lighting stay on during a power cut?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Emergency lighting systems must operate for a minimum of three hours during a mains failure. This ensures safe evacuation and adequate lighting for fire services entering the building.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What type of buildings need emergency lighting?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Any building with escape routes, shared corridors, enclosed stairwells, or areas that become unsafe in darkness must have emergency lighting. This includes shops, offices, HMOs, schools, warehouses, restaurants, hotels, and communal residential spaces.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What is the difference between maintained and non-maintained emergency lighting?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Maintained emergency lights stay on continuously and remain illuminated during power loss—common in public venues. Non-maintained lights remain off during normal operation and only switch on when mains power fails—ideal for corridors, stairwells, and workplaces.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How often should emergency lighting be tested?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Monthly function tests and an annual three-hour duration test are required by law. All results must be logged in an emergency lighting logbook. We can handle testing, logbooks, and annual certification for you.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do you provide certificates after installation?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. You receive commissioning certificates, logbooks, asset registers, testing schedules, and any applicable Electrical Installation Certificates (EICs). These documents are essential for compliance and insurance.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can you replace or upgrade old emergency lighting systems?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. We upgrade older fluorescent emergency fittings to modern LED alternatives, replace failing batteries, and redesign layouts to meet updated regulatory requirements. We also install central battery or self-test systems for improved reliability.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What is a self-test emergency lighting system?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Self-test systems automatically check their own battery, lamp, and circuit health. They reduce manual testing requirements and display visual fault indicators. They are ideal for buildings with limited on-site maintenance staff.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How do I know where emergency lights need to be placed?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Placement must follow BS EN 1838. Emergency lights must be installed on escape routes, exit doors, staircases, corridor intersections, changes of direction, windowless rooms, plant rooms, lifts, and areas where hazards exist. We assess your layout and specify exact locations.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How long does installation take?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Most small installations take 1–2 days. Larger commercial sites with many fittings or central battery systems may require additional time. All work is scheduled to minimise disruption to normal operations.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do you offer DALI/Addressable emergency lighting systems?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. We install DALI addressable systems that provide automated monitoring, central testing, and real-time fault reporting. These are ideal for large premises, multi-site operators, and buildings requiring advanced compliance management.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What is included in emergency lighting maintenance?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Maintenance includes monthly tests, annual full-duration tests, battery checks, lamp replacements, voltage verification, fault diagnosis, logbook management, and certification renewals. This ensures your system remains compliant year-round.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can you install emergency lighting in residential properties such as HMOs?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. HMOs, multi-let properties, and apartment blocks with communal areas require emergency lighting under fire safety legislation. We install compliant systems and coordinate with landlords, agents, and fire risk assessors.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do emergency lights work with energy-efficient LED fittings?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. We supply and install LED emergency bulkheads, downlights, exit signs, and twinspots designed specifically for emergency operation. LEDs offer longer battery life, reduced maintenance, and lower running costs.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What happens if my building fails a fire safety inspection?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">We provide urgent upgrades, replacement fittings, compliance rectification, fault finding, rewiring, and re-design services to bring your system up to BS 5266 standards quickly. Priority scheduling is available for enforcement notices.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can emergency lighting be integrated with fire alarms or BMS systems?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. We install emergency lighting compatible with fire alarm interfaces, building management systems, automated testing schedules, and central monitoring platforms.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do you offer site surveys before installation?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. We complete a full survey—either in-person or through provided floor plans—to assess escape routes, risk categories, wiring, ceiling heights, supply points, and installation constraints before quoting.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="py-16 px-4" id="contact">
+    <div class="max-w-screen-xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+
+        <div>
+          <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">Get in Touch</span>
+          <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-5">Contact {{name}}</h2>
+          <p class="text-gray-500 leading-relaxed mb-8">Need an electrician in {{location}}? Get in touch for a free, no-obligation quote. We respond same-day to all enquiries.</p>
+          <div class="flex flex-col gap-5">
+            <a href="tel:{{phone}}" class="flex items-center gap-4 group">
+              <span class="w-11 h-11 rounded-xl bg-zinc-100 group-hover:bg-[#1d4ed8] flex items-center justify-center transition-colors flex-shrink-0">
+                <svg class="w-5 h-5 text-zinc-600 group-hover:text-white transition-colors" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-gray-400 mb-0.5">Phone</p>
+                <p class="text-zinc-900 font-medium">{{phone}}</p>
+              </div>
+            </a>
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-zinc-100 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-gray-400 mb-0.5">Address</p>
+                <p class="text-zinc-900 font-medium">{{street}}, {{location}}, {{postcode}}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-zinc-900 rounded-2xl p-8 md:p-10 text-white">
+          <h3 class="text-2xl font-medium mb-2">Book a Free Quote</h3>
+          <p class="text-zinc-400 text-sm mb-6">Available 24/7 — no call-out fee — same-day response across {{location}}.</p>
+          <div class="flex flex-col gap-3">
+            <a href="tel:{{phone}}" class="w-full text-center py-3.5 rounded-xl bg-[#1d4ed8] text-white font-medium hover:opacity-90 transition-opacity">
+              Call Now: {{phone}}
+            </a>
+          </div>
+          <div class="mt-6 pt-6 border-t border-zinc-800 flex flex-wrap gap-4">
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> No call-out fee</span>
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> NICEIC Approved</span>
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Workmanship guaranteed</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</MainLayout>
+
+<style>
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary { list-style: none; }
+  details[open] .faq-chevron { transform: rotate(180deg); }
+  .faq-chevron { transition: transform 0.2s ease; }
+</style>

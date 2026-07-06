@@ -1,0 +1,28 @@
+---
+import Accordion from "../ui/Accordion.astro";
+import Section from "./Section.astro";
+---
+
+<Section id="faq">
+  <div class="py-16 md:py-24">
+    <div class="max-w-3xl mx-auto">
+
+      <!-- Header -->
+      <div class="text-center mb-12">
+        <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">FAQs</span>
+        <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-4">
+          [[Common Questions|Frequently Asked Questions|Questions & Answers]]
+        </h2>
+        <p class="text-gray-500 text-base">
+          Everything you need to know about hiring an [[electrician|electrical contractor]] in {{location}}.
+          [[Can't find your answer?|Still have questions?]] Call us on
+          <a href="tel:{{phone}}" class="text-[#1d4ed8] font-medium hover:underline">{{phone}}</a>.
+        </p>
+      </div>
+
+      <!-- Accordion -->
+      <Accordion />
+
+    </div>
+  </div>
+</Section>

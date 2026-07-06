@@ -1,0 +1,16 @@
+---
+import { Image } from "astro:assets";
+const { src, alt = "Hero Image", priority = false } = Astro.props;
+---
+
+<Image
+  src={src}
+  alt={alt}
+  loading={priority ? "eager" : "lazy"}
+  fetchpriority={priority ? "high" : "auto"}
+  decoding={priority ? "sync" : "async"}
+  class="w-full object-cover"
+  style={{ height: "600px" }}
+  widths={[400, 800, 1200, 1600]}
+  sizes="(max-width: 768px) 100vw, 50vw"
+/>

@@ -1,0 +1,294 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import { Image } from "astro:assets";
+import heroImg from "../assets/pics/Electrician-1.webp";
+---
+
+<MainLayout title="Electric Shower Installation {{location}} | Power & Instant Showers - {{name}}" description="Book safe, certified electric shower or power shower installation in {{location}} with {{name}}. Same-day options, full testing & documentation.">
+
+  <!-- HERO -->
+  <section slot="hero" class="pt-16 pb-0 px-4 mx-auto max-w-screen-xl lg:pt-24 lg:px-6">
+    <div class="grid md:grid-cols-2 gap-12 items-center pb-20 lg:pb-28">
+
+      <div>
+        <!-- Eyebrow -->
+        <div class="inline-flex items-center gap-2 mb-5">
+          <span class="h-px w-8 bg-[#1d4ed8]"></span>
+          <span class="text-[#1d4ed8] text-sm font-medium tracking-wide uppercase">{{name}} — {{location}}</span>
+        </div>
+
+        <h1 class="text-4xl md:text-5xl font-medium mb-5 leading-tight text-zinc-900">Electric Shower Installation {{location}} – Safe, Certified, and Fully Guaranteed</h1>
+        <p class="text-lg mb-6 text-gray-500 leading-relaxed">{{name}} provides expert electric shower installation services in {{location}} for homeowners, landlords, lettings agents, and developers. Whether you’re upgrading from a mixer system, replacing a faulty unit, or installing from scratch, we deliver safe, certified installations that meet all UK building and wiring regulations.</p>
+
+        <!-- Star rating -->
+        <div class="flex items-center gap-2 mb-6">
+          <div class="flex text-yellow-400"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg></div>
+          <span class="text-sm text-gray-600"><strong>4.9 out of 5</strong> — 200+ verified reviews</span>
+        </div>
+
+        <!-- CTAs -->
+        <div class="flex flex-wrap gap-3 mb-6">
+          <a href="tel:{{phone}}" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl text-white text-lg font-medium transition-all hover:opacity-90 active:scale-95 shadow-lg shadow-blue-200" style="background-color: #1d4ed8;">
+            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg> Call Now: {{phone}}
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 rounded-2xl border border-zinc-900 bg-white text-zinc-900 text-lg font-medium transition-all hover:bg-zinc-900 hover:text-white">
+            Free Quote →
+          </a>
+        </div>
+
+        <!-- Micro trust -->
+        <div class="flex flex-wrap gap-4 text-sm text-gray-500">
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> No call-out fee</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Free quotes</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Workmanship guaranteed</span>
+        </div>
+      </div>
+
+      <!-- Image: gradient stats + available badge -->
+      <div class="hidden md:block relative rounded-2xl overflow-hidden">
+        <Image
+          src={heroImg}
+          alt="Electric Shower Installation {{location}} – Safe, Certified, and Fully Guaranteed"
+          class="w-full h-[460px] object-cover"
+          loading="eager"
+          fetchpriority="high"
+          widths={[460, 800, 1200]}
+          sizes="(max-width: 768px) 0px, (max-width: 1280px) 50vw, 640px"
+        />
+        <!-- Gradient stats overlay -->
+        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/65 to-transparent p-6">
+          <div class="flex justify-around">
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">10+</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Years Exp.</p>
+            </div>
+            <div class="w-px bg-white/20 self-stretch"></div>
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">500+</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Jobs in {{location}}</p>
+            </div>
+            <div class="w-px bg-white/20 self-stretch"></div>
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">60 min</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Response</p>
+            </div>
+          </div>
+        </div>
+        <!-- Available Now badge -->
+        <div class="absolute top-4 right-4 bg-white rounded-xl shadow-lg px-3 py-2 flex items-center gap-2 border border-gray-100">
+          <span class="relative flex h-2.5 w-2.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
+          </span>
+          <span class="text-xs font-semibold text-zinc-900">Available Now</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="py-5 px-4 bg-zinc-900">
+    <div class="max-w-screen-xl mx-auto">
+      <div class="flex flex-wrap justify-center md:justify-between items-center gap-x-8 gap-y-3">
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> NICEIC Approved Contractor</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> BS 7671 18th Edition</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Part P Building Regs</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Fully Insured &amp; Certified</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE (3 feature cards) -->
+  <section class="py-14 px-4">
+    <div class="max-w-screen-xl mx-auto grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">Fast Response in {{location}}</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">60-minute emergency response. Same-day appointments available across {{location}} and surrounding areas.</p>
+      </div>
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">NICEIC Certified &amp; Compliant</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">All work is Part P compliant, fully certified, and Building Regs notified. Every job comes with a completion certificate.</p>
+      </div>
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">Fixed-Price, No Surprises</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">Transparent quotes before any work begins. No hidden costs, no call-out fee. Just honest pricing from {{name}}.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="pb-16 px-4">
+    <div class="max-w-4xl mx-auto service-content">
+      <p>For a more accurate quote or assessment, simply send us a photo of your current shower.</p><p>We install electric and power showers, working independently or alongside plumbers where required, and handle every element from electrical supply to final testing. Installation procedures may vary depending on the brand of your shower unit, and our team is experienced with all major brands and their specific requirements.</p><h3>What Is an Electric Shower?</h3><p>An electric shower heats cold mains water on demand using an integrated heating element powered by electricity. This is how an electric shower works: it heats water instantly as it passes through the unit using an internal element, and it does not rely on a boiler, making it a reliable option even during boiler breakdowns. Unlike mixer or gravity-fed systems, it only takes water directly from the mains cold water supply and doesn’t rely on stored hot water—making it ideal for:</p><ul><li><p>Homes with combi boilers or low hot water storage</p></li><li><p>En-suites, second bathrooms, or extensions</p></li><li><p>Flats and HMOs with shared demand</p></li><li><p>Energy-conscious usage (only heats what you use)</p></li></ul><h3>Electric vs. Power Shower – What's the Difference?</h3><ul><li><p><strong>Electric Shower:</strong> Heats cold water using electricity; works independently of your heating system. Requires sufficient water pressure (usually mains-fed). Higher wattage models heat water faster and provide a stronger flow, but require appropriate wiring and circuit protection.</p></li><li><p><strong>Power Shower:</strong> Uses both hot and cold feeds, blending them with a built-in pump to boost pressure. Typically suited to low-pressure gravity systems.</p></li></ul><p>We help determine which type suits your property, based on water pressure, existing plumbing, and electrical capacity. The kilowatt rating of an electric shower is an important consideration when selecting a unit, as it affects both performance and installation requirements.</p><h3>Electric Shower Benefits</h3><p>Electric showers provide a range of benefits that make them a smart choice for many households. One of the main advantages is their energy efficiency—since an electric shower only heats the water you use, it can help reduce energy costs compared to traditional systems that keep a tank of hot water ready. This makes electric showers especially appealing for homes with limited hot water supply or where the cost of running a full system is a concern. Whether you’re looking to install a new shower or replace an old unit, electric showers offer flexibility with a variety of power ratings to suit your needs and budget. Their straightforward installation process means less disruption and quicker access to a reliable hot shower. With a modern electric shower unit, you can enjoy consistent hot water, lower running costs, and a solution that fits seamlessly into your bathroom.</p><hr><h3>Electric Shower Installation Services</h3><ul><li><p>Full installation of new electric showers (including wiring &amp; plumbing)</p></li><li><p>Replacement of existing units (like-for-like or upgraded)</p></li><li><p>Installation of pull cords, isolator switches, and RCD/RCBO protection</p></li><li><p>Re-routing of cables, pipework, or switch location</p></li><li><p>Upgrade to higher kW-rated units (7.5kW to 10.5kW)</p></li><li><p>Power shower installation with pump integration (in coordination with plumber)</p></li><li><p>Emergency replacements (same-day response available)</p></li></ul><p>Each installation job is tailored to the specific requirements of your property and needs. Our team handles all jobs related to electric shower installation, from straightforward replacements to more complex upgrades. You can expect clear communication and professional service throughout the job.</p><h3>Types of Showers Installed</h3><ul><li><p><strong>Standard Electric Showers</strong> – 7.5kW to 10.5kW units from Mira, Triton, Bristan, etc.</p></li><li><p><strong>Thermostatic Electric Showers</strong> – Maintain temperature even with water pressure changes</p></li><li><p><strong>Eco Electric Showers</strong> – Water-saving features and energy-efficient heating elements</p></li><li><p><strong>Power Showers</strong> – Pump-assisted mixer units for strong flow in low-pressure systems</p></li><li><p><strong>Digital Showers</strong> – App-controlled temperature and timers with concealed wiring options</p></li></ul><p>We install replacement units or complete new systems depending on your setup.</p><hr><h3>Property Types We Work With</h3><ul><li><p>Owner-occupied homes</p></li><li><p>Rental flats and HMOs (landlord compliance)</p></li><li><p>New build or renovation projects</p></li><li><p>En-suites, loft conversions, and garden rooms</p></li><li><p>Hotels, care homes, and short-term lets</p></li></ul><p>We ensure each property’s consumer unit and bonding is up to regulation before installing, and will advise if the distribution board (consumer board) requires upgrading to meet current electrical standards.</p><h3>Combi Boiler Compatibility</h3><p>If your home uses a combi boiler, electric showers are an excellent option to consider. Unlike mixer showers, which rely on the combi boiler to provide hot water, electric showers take water directly from the cold water supply and heat it instantly within the unit. This means you can enjoy a hot shower even if your combi boiler is under heavy demand or temporarily out of action. For safe and effective operation, electric showers require a dedicated circuit, which must be installed by a qualified electrician. Before installing, it’s important to assess your water system and ensure the electric shower is compatible with your existing setup. By choosing an electric shower, you can avoid overloading your combi boiler and guarantee a steady supply of hot water whenever you need it.</p><hr><h3>Water System Considerations</h3><p>Before you install an electric shower, it’s crucial to evaluate your home’s water system to ensure optimal performance. Electric showers need a direct cold water supply pipe connected to the shower unit, so you’ll want to confirm that your plumbing can handle the extra demand. If you’re planning a new shower installation, you may need to upgrade your water system or add a new pipe to support the electric shower. Water pressure is another key factor—electric showers require a minimum pressure to operate efficiently, so it’s wise to have a plumber or electrician check your system before proceeding. Proper planning and assessment will help you avoid issues and ensure your new electric shower delivers a powerful, consistent flow every time.</p><hr><h3>New Consumer Unit Installation</h3><p>In some situations, installing an electric shower may mean you need a new consumer unit. This is typically necessary if your current consumer unit is outdated or doesn’t have the capacity to support the extra electrical load from the shower. A new consumer unit allows for a dedicated circuit, which is essential for the safe and reliable operation of your electric shower. It’s important to have a qualified electrician assess your existing electrical system and carry out the installation to meet all safety standards. By upgrading to a new consumer unit, you ensure your electric shower is properly protected and your home’s electrics remain safe and compliant for years to come.</p><h3>Shower Installation &amp; Certification Process</h3><ol><li><p><strong>Assessment &amp; Feasibility</strong> – Check available electrical capacity, water pressure, and isolation options</p></li><li><p><strong>Unit Positioning</strong> – Discuss safe placement and cabling/water routing. Mark the wall at the desired mounting location, then drill holes for the unit, ensuring correct placement. Use wall plugs in the drilled holes to secure the shower unit firmly to the wall. Accurately measure the cable length required for safe routing and connection.</p></li><li><p><strong>Electrical Supply Installation</strong> – New shower circuit installed to consumer unit (if needed). Feed the cable through the back-plate and connect the wires securely to the shower unit.</p></li><li><p><strong>RCD/RCBO Protection</strong> – Installed or verified as compliant</p></li><li><p><strong>Installation &amp; Testing</strong> – Earthing, polarity, load testing, and commissioning. Connect the water supply pipe and attach the hose to the shower unit. Remove the shower cover to access internal components during installation and testing, then refit the cover securely. Drill and prepare holes for both water and electrical connections, ensuring all holes are properly sealed. Use the correct drill bits and techniques when drilling into tiles or masonry to avoid damage and ensure a professional finish.</p></li><li><p><strong>Certification</strong> – Electrical Installation Certificate (EIC) or Minor Works Certificate issued</p></li></ol><p>We follow all UK bathroom zone requirements and protective device standards.</p><h3>Shower Install Compliance Checklist</h3><ul><li><p>BS 7671 (18th Edition) Wiring Regs</p></li><li><p>Part P Building Regulations (domestic electrical safety)</p></li><li><p>RCD protection on all shower circuits</p></li><li><p>Bathroom zone IP ratings observed</p></li><li><p>MCB/RCBO sized for specific unit (e.g. 40A for 9.5kW shower)</p></li><li><p>Bonding continuity checked for water and pipework</p></li></ul><p>Every installation is tested and recorded. All electrical work is carried out by qualified professionals in accordance with Part P and BS 7671 standards.</p><h3>Electric Shower Installation Costs {{location}}</h3><table style="min-width: 50px"><colgroup><col style="min-width: 25px"><col style="min-width: 25px"></colgroup><tbody><tr><th colspan="1" rowspan="1"><p>Service Type</p></th><th colspan="1" rowspan="1"><p>Price Guide (Incl. VAT)</p></th></tr><tr><td colspan="1" rowspan="1"><p>Electric shower replacement (same spec)</p></td><td colspan="1" rowspan="1"><p>From £165</p></td></tr><tr><td colspan="1" rowspan="1"><p>New shower install + circuit (up to 8.5kW)</p></td><td colspan="1" rowspan="1"><p>£280–£395</p></td></tr><tr><td colspan="1" rowspan="1"><p>High-kW unit install (9.5–10.5kW)</p></td><td colspan="1" rowspan="1"><p>From £450</p></td></tr><tr><td colspan="1" rowspan="1"><p>Power shower (inc. electrical supply)</p></td><td colspan="1" rowspan="1"><p>From £495</p></td></tr><tr><td colspan="1" rowspan="1"><p>Circuit upgrade or consumer unit work</p></td><td colspan="1" rowspan="1"><p>Custom quote</p></td></tr><tr><td colspan="1" rowspan="1"><p>Same-day or emergency replacement</p></td><td colspan="1" rowspan="1"><p>Call for availability</p></td></tr></tbody></table><p>Quoted rates include parts, labour, testing, and certification unless stated. Please note: prices may vary depending on the complexity of the installation and property type.</p><p>Investing in professional installation can save you money in the long run by preventing expensive damages or repairs.</p><p><strong>Note:</strong> The listed prices are guides only and may not include additional costs for unforeseen electrical work or property-specific requirements. Always confirm final pricing and any exclusions before proceeding.</p><h3>Why Choose {{name}} for Shower Installations?</h3><ul><li><p>NICEIC or NAPIT certified electricians</p></li><li><p>Experience across leading UK shower brands</p></li><li><p>Power and electric showers installed with full compliance</p></li><li><p>Clean, fast work with guaranteed results</p></li><li><p>Certification and legal documentation provided</p></li></ul><p>We handle every element—from fused spurs to final spray.</p><hr><h2>Book an Electric or Power Shower Installation in {{location}}</h2><p>Need to install, replace, or upgrade an electric shower? Book a compliant, efficient service with {{name}} in {{location}}.</p><p><strong>Call {{phone}}</strong> or request a callback now.</p><p>Visit our Electricians {{location}} page for more services.</p><hr>
+    </div>
+  </section>
+
+  <!-- MID-PAGE CTA STRIP -->
+  <section class="py-12 px-4" style="background-color: #1d4ed8;">
+    <div class="max-w-screen-xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="text-white font-semibold text-xl mb-1">Ready to book in {{location}}?</p>
+        <p class="text-white text-sm">Same-day service available — no call-out fee — NICEIC certified</p>
+      </div>
+      <a href="tel:{{phone}}" class="flex-shrink-0 inline-flex items-center gap-3 px-8 py-4 bg-white text-[#1d4ed8] rounded-2xl font-semibold text-lg hover:bg-blue-50 transition-colors">
+        <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg> Call Now: {{phone}}
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 px-4">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12">
+        <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">FAQs</span>
+        <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-4">Common Questions</h2>
+        <p class="text-gray-500 text-base">
+          Still have questions? Call us on
+          <a href="tel:{{phone}}" class="text-[#1d4ed8] font-medium hover:underline">{{phone}}</a>.
+        </p>
+      </div>
+      <div class="flex flex-col gap-3">
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can I upgrade to a more powerful electric shower?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes, but this may require new wiring and a larger MCB or RCBO. We assess this during the survey before any work begins.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do I need a plumber for a power shower?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">For power showers, yes — a plumber is typically required to handle pipework and pump installation. We can work alongside your chosen plumber or recommend one.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What power rating is best for an electric shower?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">8.5kW to 9.5kW is most common for UK homes. Higher ratings heat water faster but require heavier cabling and protection. We advise on the best option for your property during the survey.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Is RCD protection required for electric showers?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. RCD or RCBO protection is mandatory for all new or modified shower circuits under current UK wiring regulations. We fit this as standard on every installation.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can I fit an electric shower in a loft or garden room?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Absolutely — if water pressure and circuit routing allow. We install in converted spaces with proper testing and certification to ensure full compliance.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do I get documentation after installation?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. We issue either an EIC or Minor Works Certificate based on the scope of installation, confirming the work meets BS 7671 standards.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="py-16 px-4" id="contact">
+    <div class="max-w-screen-xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+
+        <div>
+          <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">Get in Touch</span>
+          <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-5">Contact {{name}}</h2>
+          <p class="text-gray-500 leading-relaxed mb-8">Need an electrician in {{location}}? Get in touch for a free, no-obligation quote. We respond same-day to all enquiries.</p>
+          <div class="flex flex-col gap-5">
+            <a href="tel:{{phone}}" class="flex items-center gap-4 group">
+              <span class="w-11 h-11 rounded-xl bg-zinc-100 group-hover:bg-[#1d4ed8] flex items-center justify-center transition-colors flex-shrink-0">
+                <svg class="w-5 h-5 text-zinc-600 group-hover:text-white transition-colors" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-gray-400 mb-0.5">Phone</p>
+                <p class="text-zinc-900 font-medium">{{phone}}</p>
+              </div>
+            </a>
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-zinc-100 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-gray-400 mb-0.5">Address</p>
+                <p class="text-zinc-900 font-medium">{{street}}, {{location}}, {{postcode}}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-zinc-900 rounded-2xl p-8 md:p-10 text-white">
+          <h3 class="text-2xl font-medium mb-2">Book a Free Quote</h3>
+          <p class="text-zinc-400 text-sm mb-6">Available 24/7 — no call-out fee — same-day response across {{location}}.</p>
+          <div class="flex flex-col gap-3">
+            <a href="tel:{{phone}}" class="w-full text-center py-3.5 rounded-xl bg-[#1d4ed8] text-white font-medium hover:opacity-90 transition-opacity">
+              Call Now: {{phone}}
+            </a>
+          </div>
+          <div class="mt-6 pt-6 border-t border-zinc-800 flex flex-wrap gap-4">
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> No call-out fee</span>
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> NICEIC Approved</span>
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Workmanship guaranteed</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</MainLayout>
+
+<style>
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary { list-style: none; }
+  details[open] .faq-chevron { transform: rotate(180deg); }
+  .faq-chevron { transition: transform 0.2s ease; }
+</style>

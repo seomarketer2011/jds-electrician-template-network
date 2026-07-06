@@ -1,0 +1,342 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import { Image } from "astro:assets";
+import heroImg from "../assets/pics/floor.webp";
+---
+
+<MainLayout title="Electric Underfloor Heating Installation | Certified Electricians {{location}}" description="Install energy-efficient electric underfloor heating with expert electricians in {{location}}. All floor types, smart thermostat integration, and same-day service options.">
+
+  <!-- HERO -->
+  <section slot="hero" class="pt-16 pb-0 px-4 mx-auto max-w-screen-xl lg:pt-24 lg:px-6">
+    <div class="grid md:grid-cols-2 gap-12 items-center pb-20 lg:pb-28">
+
+      <div>
+        <!-- Eyebrow -->
+        <div class="inline-flex items-center gap-2 mb-5">
+          <span class="h-px w-8 bg-[#1d4ed8]"></span>
+          <span class="text-[#1d4ed8] text-sm font-medium tracking-wide uppercase">{{name}} — {{location}}</span>
+        </div>
+
+        <h1 class="text-4xl md:text-5xl font-medium mb-5 leading-tight text-zinc-900">Electric Under Floor Heating Installation {{location}}</h1>
+        <p class="text-lg mb-6 text-gray-500 leading-relaxed">Looking for reliable and energy-efficient heating solutions? Our certified Electricians in {{location}} specialize in Electric Underfloor Heating systems—designed for modern homes, renovations, and eco-conscious homeowners.</p>
+
+        <!-- Star rating -->
+        <div class="flex items-center gap-2 mb-6">
+          <div class="flex text-yellow-400"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg></div>
+          <span class="text-sm text-gray-600"><strong>4.9 out of 5</strong> — 200+ verified reviews</span>
+        </div>
+
+        <!-- CTAs -->
+        <div class="flex flex-wrap gap-3 mb-6">
+          <a href="tel:{{phone}}" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl text-white text-lg font-medium transition-all hover:opacity-90 active:scale-95 shadow-lg shadow-blue-200" style="background-color: #1d4ed8;">
+            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg> Call Now: {{phone}}
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 rounded-2xl border border-zinc-900 bg-white text-zinc-900 text-lg font-medium transition-all hover:bg-zinc-900 hover:text-white">
+            Free Quote →
+          </a>
+        </div>
+
+        <!-- Micro trust -->
+        <div class="flex flex-wrap gap-4 text-sm text-gray-500">
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> No call-out fee</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Free quotes</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Workmanship guaranteed</span>
+        </div>
+      </div>
+
+      <!-- Image: gradient stats + available badge -->
+      <div class="hidden md:block relative rounded-2xl overflow-hidden">
+        <Image
+          src={heroImg}
+          alt="Electric Under Floor Heating Installation {{location}}"
+          class="w-full h-[460px] object-cover"
+          loading="eager"
+          fetchpriority="high"
+          widths={[460, 800, 1200]}
+          sizes="(max-width: 768px) 0px, (max-width: 1280px) 50vw, 640px"
+        />
+        <!-- Gradient stats overlay -->
+        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/65 to-transparent p-6">
+          <div class="flex justify-around">
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">10+</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Years Exp.</p>
+            </div>
+            <div class="w-px bg-white/20 self-stretch"></div>
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">500+</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Jobs in {{location}}</p>
+            </div>
+            <div class="w-px bg-white/20 self-stretch"></div>
+            <div class="text-center">
+              <p class="text-2xl font-bold text-white">60 min</p>
+              <p class="text-xs text-white/70 uppercase tracking-wide mt-0.5">Response</p>
+            </div>
+          </div>
+        </div>
+        <!-- Available Now badge -->
+        <div class="absolute top-4 right-4 bg-white rounded-xl shadow-lg px-3 py-2 flex items-center gap-2 border border-gray-100">
+          <span class="relative flex h-2.5 w-2.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
+          </span>
+          <span class="text-xs font-semibold text-zinc-900">Available Now</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="py-5 px-4 bg-zinc-900">
+    <div class="max-w-screen-xl mx-auto">
+      <div class="flex flex-wrap justify-center md:justify-between items-center gap-x-8 gap-y-3">
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> NICEIC Approved Contractor</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> BS 7671 18th Edition</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Part P Building Regs</span>
+        <span class="flex items-center gap-2 text-white text-sm font-medium"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Fully Insured &amp; Certified</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE (3 feature cards) -->
+  <section class="py-14 px-4">
+    <div class="max-w-screen-xl mx-auto grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">Fast Response in {{location}}</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">60-minute emergency response. Same-day appointments available across {{location}} and surrounding areas.</p>
+      </div>
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">NICEIC Certified &amp; Compliant</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">All work is Part P compliant, fully certified, and Building Regs notified. Every job comes with a completion certificate.</p>
+      </div>
+      <div class="rounded-2xl border border-gray-100 shadow-sm p-7">
+        <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5">
+          <svg class="w-6 h-6 text-[#1d4ed8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+        </div>
+        <h2 class="text-base font-semibold text-zinc-900 mb-2">Fixed-Price, No Surprises</h2>
+        <p class="text-gray-600 text-sm leading-relaxed">Transparent quotes before any work begins. No hidden costs, no call-out fee. Just honest pricing from {{name}}.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="pb-16 px-4">
+    <div class="max-w-4xl mx-auto service-content">
+      <hr><h3>What Is Electric Underfloor Heating?</h3><p>Electric underfloor heating uses heating cables or mats installed beneath your flooring to deliver efficient, evenly distributed warmth. Electric underfloor heating works by passing an electric current through these cables or wires, causing them to heat up and radiate warmth into the room. It eliminates the need for radiators and frees up wall space, offering a sleek and silent alternative.</p><p>There are different types of electric underfloor heating, such as mats and loose wire systems, each suited to different installation needs.</p><h3>Types of Underfloor Heating: Electric vs. Water-Based</h3><table style="min-width: 75px"><colgroup><col style="min-width: 25px"><col style="min-width: 25px"><col style="min-width: 25px"></colgroup><tbody><tr><th colspan="1" rowspan="1"><p>Feature</p></th><th colspan="1" rowspan="1"><p>Electric</p></th><th colspan="1" rowspan="1"><p>Water-Based</p></th></tr><tr><td colspan="1" rowspan="1"><p>Installation Cost</p></td><td colspan="1" rowspan="1"><p>Lower</p></td><td colspan="1" rowspan="1"><p>Higher</p></td></tr><tr><td colspan="1" rowspan="1"><p>Ideal For</p></td><td colspan="1" rowspan="1"><p>Retrofits &amp; small areas</p></td><td colspan="1" rowspan="1"><p>New builds &amp; large spaces</p></td></tr><tr><td colspan="1" rowspan="1"><p>Response Time</p></td><td colspan="1" rowspan="1"><p>Fast</p></td><td colspan="1" rowspan="1"><p>Slower</p></td></tr><tr><td colspan="1" rowspan="1"><p>Maintenance</p></td><td colspan="1" rowspan="1"><p>Minimal</p></td><td colspan="1" rowspan="1"><p>Regular servicing</p></td></tr></tbody></table><p>Electric systems are ideal for quick installations and smaller spaces, while water-based systems are better suited for larger or new-build properties. For water-based underfloor heating, a qualified plumber is required to connect the system to the manifold and perform a pressure test to check for leaks and ensure safe, proper operation before the pipes are covered.</p><p>Careful planning and preparation are essential for any underfloor heating project, regardless of the system type.</p><h3>Materials and Tools Needed</h3><p>To successfully install an electric underfloor heating system, having the right materials and tools on hand is essential. You’ll need an electric underfloor heating mat or loose cable, depending on your chosen system, as well as insulation boards to maximize heat efficiency and minimize energy loss. A reliable thermostat and floor sensor are crucial for precise temperature control, while power supply cables connect your underfloor heating system safely to the mains supply.</p><p>For the installation process, basic tools such as a tape measure for accurate floor area measurement, a multimeter for electrical testing, and wire cutters for preparing cables are required. A qualified electrician should always handle the final electrical connections to ensure your heating system is installed correctly and safely, meeting all regulatory standards.</p><hr><h3>Pre-Installation Preparation</h3><p>Proper preparation is key to a smooth and effective electric underfloor heating installation. Start by measuring your floor area carefully to determine the correct size of heating mat or cable needed for your underfloor heating system. Clear the space of any debris and ensure the subfloor is clean, dry, and level—any unevenness can be corrected with a self levelling compound for a flawless finish.</p><p>Before installing an electric underfloor heating mat or cable, always consult the manufacturer’s installation instructions for your specific heating system. This ensures compatibility with your chosen floor covering and helps avoid common pitfalls, setting the stage for a successful and long-lasting underfloor heating solution.</p><hr><h3>Installation Process: Step-by-Step</h3><p>To fit electric underfloor heating, the process involves several key steps to ensure a safe and efficient installation. Here’s how to install underfloor heating:</p><ol><li><p>Site Assessment &amp; Subfloor Check</p></li><li><p>Custom Layout Design</p></li><li><p>Mat or Cable Installation (Follow the manufacturer's fitting instructions closely to install underfloor heating correctly.)</p></li><li><p>Thermostat Fitting</p></li><li><p>Testing &amp; Safety Checks (A resistance test should be performed with a multimeter before proceeding to the next stage.)</p></li><li><p>Final Flooring Placement (Final tests are carried out to ensure the system operates as intended before making the final connection to the mains supply.)</p></li></ol><p>All installations are handled by licensed electricians, compliant with UK Part P regulations.</p><h3>Subfloor Compatibility</h3><p>Proper preparation of the floor substrate is essential for optimal performance of your underfloor heating system.</p><p>Our systems are compatible with:</p><ul><li><p>Wood</p></li><li><p>Concrete</p></li><li><p>Tile or Stone</p></li><li><p>Laminate or Vinyl</p></li></ul><p>A damp proof membrane may be required to protect the insulation and heating system from moisture, especially on concrete subfloors.</p><p>We assess your subfloor and recommend the optimal system setup.</p><p>When installing underfloor heating beneath tiles, a suitable tile adhesive should be used to secure the heating mats or cables before laying the tiles.</p><h3>Cost to Install Electric Underfloor Heating in {{location}}</h3><table style="min-width: 75px"><colgroup><col style="min-width: 25px"><col style="min-width: 25px"><col style="min-width: 25px"></colgroup><tbody><tr><th colspan="1" rowspan="1"><p>Room Type</p></th><th colspan="1" rowspan="1"><p>Size</p></th><th colspan="1" rowspan="1"><p>Estimated Cost</p></th></tr><tr><td colspan="1" rowspan="1"><p>Bathroom</p></td><td colspan="1" rowspan="1"><p>4m²</p></td><td colspan="1" rowspan="1"><p>£400–£600</p></td></tr><tr><td colspan="1" rowspan="1"><p>Kitchen</p></td><td colspan="1" rowspan="1"><p>10m²</p></td><td colspan="1" rowspan="1"><p>£800–£1200</p></td></tr><tr><td colspan="1" rowspan="1"><p>Full Home</p></td><td colspan="1" rowspan="1"><p>Varies</p></td><td colspan="1" rowspan="1"><p>Custom Quote</p></td></tr></tbody></table><p>Price factors include:</p><ul><li><p>System type (cable vs mat)</p></li><li><p>Floor covering</p></li><li><p>Subfloor condition</p></li><li><p>Thermostat type (manual or smart)</p></li></ul><p>Opting for an electric underfloor heating kit can help save money, especially for DIY enthusiasts who want to manage installation costs. An underfloor heating kit typically includes all the essential components needed for installation—such as heating cables or wires, a thermostat, power cables, and fixing materials—making it a cost-effective solution for many homeowners.</p><p>Extras:</p><ul><li><p>Insulation boards: £10–£20/m²</p></li><li><p>Smart thermostats: £100–£250</p></li></ul><h3>Electric vs. Traditional Heating Costs</h3><ul><li><p>Electric underfloor heating is more efficient for targeted room use</p></li><li><p>Combine with smart thermostats to reduce energy bills by up to 25%</p></li><li><p>Integrates well with solar systems for sustainable performance</p></li></ul><hr><h3>UK Regulations &amp; Compliance</h3><p>To stay compliant with UK Building Regulations:</p><ul><li><p>Must follow Part P rules for electrical safety</p></li><li><p>RCD protection is mandatory</p></li><li><p>Installations in kitchens/bathrooms must be certified</p></li><li><p>Work must be carried out or signed off by a registered electrician</p></li></ul><p>Required documentation:</p><ul><li><p>Electrical Installation Certificate (EIC)</p></li><li><p>Building Control Notification (if DIY)</p></li><li><p>Manufacturer’s warranty documents</p></li></ul><hr><h3>Documentation Checklist</h3><p>We provide:</p><ul><li><p>System schematics</p></li><li><p>Compliance certificates</p></li><li><p>Serial numbers &amp; specs</p></li><li><p>Warranty registrations</p></li><li><p>User manuals &amp; thermostat guides</p></li></ul><p>Clients receive a digital and physical copy post-installation.</p><hr><h3>Energy Efficiency &amp; Green Heating</h3><ul><li><p>Zero emissions at point-of-use</p></li><li><p>Ideal for passive homes and tight insulation envelopes</p></li><li><p>Operates efficiently with smart thermostats and timers</p></li><li><p>Can be paired with solar for net-zero heating</p></li></ul><p>Grants:</p><ul><li><p>Under ECO4, insulation upgrades may apply</p></li><li><p>While direct grants for electric heating are rare, whole-home upgrades may qualify</p></li></ul><hr><h3>Solar Panels and Electric Underfloor Heating</h3><p>Pairing solar panels with electric underfloor heating systems is an excellent way to create an energy efficient and environmentally friendly heating solution. By generating your own renewable electricity, you can power your underfloor heating system, significantly reducing your energy consumption and reliance on the grid. This combination not only lowers running costs but also supports a more sustainable lifestyle.</p><p>To maximize the benefits, it’s important to consult with an underfloor heating expert who can advise on the best way to integrate solar panels with your electric underfloor heating system. With the right setup, you can enjoy comfortable, radiant heat throughout your home while minimizing your carbon footprint and making the most of modern heating systems.</p><hr><h3>Smart Thermostat Integration</h3><p>Compatible with:</p><ul><li><p>Google Nest</p></li><li><p>Tado°</p></li><li><p>Hive</p></li><li><p>Amazon Alexa</p></li></ul><p>Features:</p><ul><li><p>Remote app control</p></li><li><p>Smart zoning</p></li><li><p>Usage analytics</p></li><li><p>Voice commands</p></li></ul><hr><h3>Pros and Cons of Electric Underfloor Heating</h3><p>Pros:</p><ul><li><p>Quick warm-up</p></li><li><p>Silent operation</p></li><li><p>Low maintenance</p></li><li><p>Perfect for small spaces and renovations</p></li><li><p>What makes electric underfloor heating a popular choice is its ease of use, energy efficiency, and minimal maintenance requirements, making it ideal for both residential and commercial properties.</p></li></ul><p>Cons:</p><ul><li><p>Higher running costs in large areas</p></li><li><p>Not suitable for all floor types without prep</p></li></ul><p>A wide range of electric underfloor heating products is available, offering high-quality, customizable solutions to suit different property types and preferences.</p><h3>Installation Timeframes</h3><table style="min-width: 50px"><colgroup><col style="min-width: 25px"><col style="min-width: 25px"></colgroup><tbody><tr><th colspan="1" rowspan="1"><p>Project Size</p></th><th colspan="1" rowspan="1"><p>Estimated Duration</p></th></tr><tr><td colspan="1" rowspan="1"><p>Single Room</p></td><td colspan="1" rowspan="1"><p>1 Day</p></td></tr><tr><td colspan="1" rowspan="1"><p>Multi-room</p></td><td colspan="1" rowspan="1"><p>2–3 Days</p></td></tr><tr><td colspan="1" rowspan="1"><p>Full Home</p></td><td colspan="1" rowspan="1"><p>3–5 Days</p></td></tr></tbody></table><p>We coordinate closely to minimize disruption and meet deadlines.</p><hr><h3>Maintenance Requirements</h3><ul><li><p>No annual servicing needed</p></li><li><p>Thermostat updates occasionally</p></li><li><p>Electrical inspection every 5–10 years</p></li></ul><hr><h3>Warranty &amp; Lifespan</h3><ul><li><p>Heating mats: Up to 25 years</p></li><li><p>Thermostats: 3–10 years depending on brand</p></li><li><p>Installation warranty: 2–5 years</p></li></ul><p>All systems are eligible for manufacturer-backed warranties when installed by certified professionals.</p><hr><h2>Why Choose Our Electricians in {{location}}?</h2><ul><li><p>NICEIC-registered professionals</p></li><li><p>Free site assessments</p></li><li><p>Transparent pricing</p></li><li><p>Expert advice on system choice</p></li><li><p>Compliance with all UK standards</p></li></ul><hr><h2>Ready to Warm Up Your Floors?</h2><p>Contact our expert Electricians in {{location}} today for a quote or site survey. We make underfloor heating simple, efficient, and 100 percent compliant.</p><p>Call {{phone}} or book online today.</p><hr><p></p>
+    </div>
+  </section>
+
+  <!-- MID-PAGE CTA STRIP -->
+  <section class="py-12 px-4" style="background-color: #1d4ed8;">
+    <div class="max-w-screen-xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="text-white font-semibold text-xl mb-1">Ready to book in {{location}}?</p>
+        <p class="text-white text-sm">Same-day service available — no call-out fee — NICEIC certified</p>
+      </div>
+      <a href="tel:{{phone}}" class="flex-shrink-0 inline-flex items-center gap-3 px-8 py-4 bg-white text-[#1d4ed8] rounded-2xl font-semibold text-lg hover:bg-blue-50 transition-colors">
+        <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg> Call Now: {{phone}}
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 px-4">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12">
+        <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">FAQs</span>
+        <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-4">Common Questions</h2>
+        <p class="text-gray-500 text-base">
+          Still have questions? Call us on
+          <a href="tel:{{phone}}" class="text-[#1d4ed8] font-medium hover:underline">{{phone}}</a>.
+        </p>
+      </div>
+      <div class="flex flex-col gap-3">
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What is the difference between electric and water underfloor heating systems?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Electric underfloor heating uses heating cables or mats installed beneath the floor surface, while water systems circulate warm water through pipes. Electric systems are faster and easier to install, making them ideal for renovations, single rooms, and smaller spaces. Water systems are typically used in new builds or large areas where plumbing integration is easier.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can I install electric underfloor heating myself?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">A competent DIY installer can lay heating mats or cables, but any electrical connection to the mains supply must legally be completed or certified by a qualified electrician. This ensures compliance with UK electrical regulations and guarantees the system operates safely.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How much does it cost to install electric underfloor heating?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Costs vary depending on system type, room size, insulation requirements, and floor finish. Most installations fall between £50 and £100 per square metre, excluding additional expenses such as insulation boards, smart thermostats, or bathroom preparation.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">What types of floor coverings are suitable for electric underfloor heating?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Electric underfloor heating is compatible with tile, stone, engineered wood, laminate, vinyl, and carpet (with the correct underlay). Always follow manufacturer guidelines to ensure appropriate heat transfer and protect the warranty of both flooring and heating system.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How energy-efficient is electric underfloor heating?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Electric underfloor heating can be very energy efficient when paired with insulation boards and a programmable thermostat. Because heat is distributed evenly across the floor, the system typically runs at a lower temperature than radiators, reducing overall energy use.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can electric underfloor heating be used with solar panels?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. Electric underfloor heating works well alongside solar PV systems, allowing homeowners to offset running costs with self-generated electricity. This makes the system more economical and environmentally sustainable.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How long does it take to install electric underfloor heating?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Single-room installations are typically completed within one day. Larger rooms, multiple rooms, or more complex projects involving floor preparation may take several days.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Do I need to use insulation boards with electric underfloor heating?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Using insulation boards is strongly recommended. They reduce heat loss into the subfloor, improve warm-up times, enhance heat efficiency, and significantly lower running costs.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">Can I use electric underfloor heating with a wooden floor?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Yes. Electric underfloor heating works with engineered wood and many solid wood floors. Always check the manufacturer's temperature limits, as excessive heat may warp or dry out natural wood.</p>
+          </div>
+        </details>
+        <details class="faq-item group border border-gray-200 rounded-2xl bg-white overflow-hidden">
+          <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer select-none list-none">
+            <span class="text-base font-medium text-zinc-900 leading-snug">How do I control the temperature of my electric underfloor heating?</span>
+            <span class="faq-icon flex-shrink-0 w-8 h-8 rounded-full bg-zinc-100 group-open:bg-zinc-900 flex items-center justify-center transition-colors duration-200">
+              <svg class="w-4 h-4 text-zinc-600 group-open:text-white transition-colors duration-200 faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </span>
+          </summary>
+          <div class="px-6 pb-5">
+            <div class="h-px bg-gray-100 mb-4"></div>
+            <p class="text-gray-600 text-sm leading-relaxed">Temperature is managed through a thermostat, which can be manually operated or fully programmable. Many systems now include Wi-Fi enabled thermostats, allowing temperature adjustments via smartphone apps and improving energy efficiency.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="py-16 px-4" id="contact">
+    <div class="max-w-screen-xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+
+        <div>
+          <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">Get in Touch</span>
+          <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-5">Contact {{name}}</h2>
+          <p class="text-gray-500 leading-relaxed mb-8">Need an electrician in {{location}}? Get in touch for a free, no-obligation quote. We respond same-day to all enquiries.</p>
+          <div class="flex flex-col gap-5">
+            <a href="tel:{{phone}}" class="flex items-center gap-4 group">
+              <span class="w-11 h-11 rounded-xl bg-zinc-100 group-hover:bg-[#1d4ed8] flex items-center justify-center transition-colors flex-shrink-0">
+                <svg class="w-5 h-5 text-zinc-600 group-hover:text-white transition-colors" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-gray-400 mb-0.5">Phone</p>
+                <p class="text-zinc-900 font-medium">{{phone}}</p>
+              </div>
+            </a>
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-zinc-100 flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </span>
+              <div>
+                <p class="text-xs text-gray-400 mb-0.5">Address</p>
+                <p class="text-zinc-900 font-medium">{{street}}, {{location}}, {{postcode}}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-zinc-900 rounded-2xl p-8 md:p-10 text-white">
+          <h3 class="text-2xl font-medium mb-2">Book a Free Quote</h3>
+          <p class="text-zinc-400 text-sm mb-6">Available 24/7 — no call-out fee — same-day response across {{location}}.</p>
+          <div class="flex flex-col gap-3">
+            <a href="tel:{{phone}}" class="w-full text-center py-3.5 rounded-xl bg-[#1d4ed8] text-white font-medium hover:opacity-90 transition-opacity">
+              Call Now: {{phone}}
+            </a>
+          </div>
+          <div class="mt-6 pt-6 border-t border-zinc-800 flex flex-wrap gap-4">
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> No call-out fee</span>
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> NICEIC Approved</span>
+            <span class="flex items-center gap-1.5 text-sm text-zinc-400"><svg class="w-4 h-4 text-[#1d4ed8] shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg> Workmanship guaranteed</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</MainLayout>
+
+<style>
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary { list-style: none; }
+  details[open] .faq-chevron { transform: rotate(180deg); }
+  .faq-chevron { transition: transform 0.2s ease; }
+</style>

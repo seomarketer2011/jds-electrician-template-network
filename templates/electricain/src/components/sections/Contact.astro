@@ -1,0 +1,77 @@
+---
+import Section from "./Section.astro";
+---
+
+<Section id="contact">
+  <div class="py-16 md:py-24">
+
+    <div class="grid md:grid-cols-2 gap-12 items-start">
+
+      <!-- Left: info -->
+      <div>
+        <span class="inline-block text-sm font-medium text-[#1d4ed8] uppercase tracking-widest mb-3">Get in Touch</span>
+        <h2 class="text-3xl md:text-4xl font-medium text-zinc-900 mb-5">
+          [[Contact|Reach]] {{name}}
+        </h2>
+        <p class="text-gray-500 leading-relaxed mb-8">
+          [[Need an electrician|Looking for a certified electrician]] in {{location}}? [[Call us|Get in touch]] for a [[free, no-obligation|free]] quote. We [[respond quickly|aim to reply]] to all [[enquiries|messages]] — [[same day|within hours]].
+        </p>
+
+        <div class="flex flex-col gap-5">
+          <a href="tel:{{phone}}" class="flex items-center gap-4 group">
+            <span class="w-11 h-11 rounded-xl bg-zinc-100 group-hover:bg-[#1d4ed8] flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5 text-zinc-600 group-hover:text-white transition-colors" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.01l-2.21 2.21z"/>
+              </svg>
+            </span>
+            <div>
+              <p class="text-xs text-gray-400 mb-0.5">Phone</p>
+              <p class="text-zinc-900 font-medium">{{phone}}</p>
+            </div>
+          </a>
+
+          <div class="flex items-center gap-4">
+            <span class="w-11 h-11 rounded-xl bg-zinc-100 flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-zinc-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </span>
+            <div>
+              <p class="text-xs text-gray-400 mb-0.5">Address</p>
+              <p class="text-zinc-900 font-medium">{{street}}, {{location}}, {{postcode}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: CTA card -->
+      <div class="bg-zinc-900 rounded-2xl p-8 md:p-10 text-white">
+        <h3 class="text-2xl font-medium mb-2">[[Book a Free Quote|Request a Quote|Get a Free Estimate]]</h3>
+        <p class="text-zinc-400 text-sm mb-6">
+          [[Available 24/7|On call now]] — [[no call-out fee|free quotes]] — [[same-day|rapid]] response across {{location}}.
+        </p>
+        <div class="flex flex-col gap-3">
+          <a href="tel:{{phone}}" class="w-full text-center py-3.5 rounded-xl bg-[#1d4ed8] text-white font-medium hover:opacity-90 transition-opacity">
+            Call [[Now|Us]]: {{phone}}
+          </a>
+        </div>
+        <div class="mt-6 pt-6 border-t border-zinc-800 flex flex-wrap gap-4">
+          <span class="flex items-center gap-1.5 text-sm text-zinc-400">
+            <svg class="w-4 h-4 text-[#1d4ed8]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            No call-out fee
+          </span>
+          <span class="flex items-center gap-1.5 text-sm text-zinc-400">
+            <svg class="w-4 h-4 text-[#1d4ed8]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            NICEIC Approved
+          </span>
+          <span class="flex items-center gap-1.5 text-sm text-zinc-400">
+            <svg class="w-4 h-4 text-[#1d4ed8]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            Workmanship guaranteed
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</Section>

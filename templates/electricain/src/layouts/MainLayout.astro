@@ -1,0 +1,76 @@
+---
+import Footer from "../components/ui/Footer.astro";
+import Navbar from "../components/ui/Navbar.astro";
+import MainHead from "./MainHead.astro";
+import "../styles/global.css";
+
+const { ...props } = Astro.props;
+---
+
+<html lang="en">
+  <MainHead {...props} />
+  <body class="bg-white font-grotesk">
+    <main>
+      <Navbar />
+
+      <!-- Above the fold -->
+      <slot name="hero" />
+
+      <!-- Below the fold sections -->
+      <div class="content-auto">
+        <slot />
+      </div>
+
+      <Footer />
+    </main>
+  </body>
+
+  <style>
+    .content-auto {
+      content-visibility: auto;
+      contain-intrinsic-size: 800px;
+    }
+
+    html.lenis {
+      height: auto;
+    }
+    .lenis.lenis-smooth {
+      scroll-behavior: auto;
+    }
+    .lenis.lenis-smooth [data-lenis-prevent] {
+      overscroll-behavior: contain;
+    }
+    .lenis.lenis-stopped {
+      overflow: hidden;
+    }
+  </style>
+
+  <script>
+    import Lenis from "lenis";
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const lenis = new Lenis();
+
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+
+      requestAnimationFrame(raf);
+
+      const anchorLinks = document.querySelectorAll('a[href^="#"]');
+
+      anchorLinks.forEach((link) => {
+        link.addEventListener("click", (e) => {
+          e.preventDefault();
+
+          const t = e.currentTarget;
+
+          if (t) {
+            lenis.scrollTo(t.getAttribute("href"), { offset: -132 } ?? "");
+          }
+        });
+      });
+    });
+  </script>
+</html>

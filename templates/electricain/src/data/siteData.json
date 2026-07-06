@@ -1,0 +1,8 @@
+{
+  "title": "{{name}}",
+  "description": "{{meta_description}}",
+  "image": {
+    "src": "/og.png",
+    "alt": "{{site_title}}"
+  }
+}

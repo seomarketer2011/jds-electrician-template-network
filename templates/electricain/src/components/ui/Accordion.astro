@@ -1,0 +1,36 @@
+---
+import AccordionItem from "./AccordionItem.astro";
+
+const content = [
+  {
+    title: "Are you NICEIC approved and Part P registered?",
+    description: "[[Yes, absolutely|Yes]] — {{name}} is [[NICEIC approved and Part P registered|fully certified and Part P compliant]], meaning all our electrical work [[meets|exceeds]] current UK safety standards. We issue [[Minor Works Certificates|Electrical Installation Certificates]] for every job, so you're [[fully covered|protected]] for insurance and compliance purposes."
+  },
+  {
+    title: "How quickly can you respond to an emergency callout in {{location}}?",
+    description: "We [[aim to|typically]] reach most locations in {{location}} within [[60|45–90]] minutes. Our [[24/7|round-the-clock]] emergency electricians are available [[365 days a year|every day of the year]], including [[bank holidays and weekends|weekends and public holidays]]. Call {{phone}} for immediate assistance."
+  },
+  {
+    title: "Do you charge a call-out fee?",
+    description: "[[No — we do not charge a call-out fee|No call-out fee applies]] for jobs in {{location}} and [[the surrounding areas|nearby areas]]. You'll receive a [[clear, upfront|transparent, fixed]] quote before any work begins. [[No hidden costs, no surprises|What we quote is what you pay]]."
+  },
+  {
+    title: "What types of electrical work do you carry out?",
+    description: "{{name}} covers the [[full range|complete spectrum]] of domestic and [[light commercial|small commercial]] electrical services — including [[consumer unit upgrades|fuse board replacements]], EICR certificates, [[EV charger installation|electric vehicle charging points]], [[rewires|full and partial rewires]], fault finding, [[socket and lighting|socket, switch and lighting]] installations, fire alarms, and [[much more|a wide range of other work]]. Visit our Services page to see the full list."
+  },
+  {
+    title: "How much does an electrician in {{location}} cost?",
+    description: "Hourly rates for qualified electricians in {{location}} [[typically range from|are usually]] £70–£120 per hour depending on the complexity of the work. Fixed-price jobs [[such as consumer unit upgrades or EICR inspections|like fuse board replacements and electrical certificates]] are priced upfront. [[Contact us|Call {{phone}}]] for a [[free, no-obligation quote|free quote with no obligation]]."
+  },
+  {
+    title: "Is your work guaranteed?",
+    description: "[[Yes|Absolutely]] — all work carried out by {{name}} is backed by our [[workmanship guarantee|labour guarantee]]. We also issue the appropriate [[electrical certificates|certification]] for every job, giving you [[complete peace of mind|full protection]] for insurance and [[future property sales|when selling your home]]."
+  }
+];
+---
+
+<div class="flex flex-col gap-3">
+  {content.map((item) => (
+    <AccordionItem title={item.title} description={item.description} />
+  ))}
+</div>

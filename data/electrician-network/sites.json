@@ -1,0 +1,23 @@
+[
+  {
+    "domain": "jdselectriciansfulham.co.uk",
+    "cf_project": "jdselectriciansfulham",
+    "name": "JDS Electricians Fulham",
+    "service_name": "electrician",
+    "phone": "020-7946-0199",
+    "email": "info@jdselectriciansfulham.co.uk",
+    "address": {
+      "street": "Fulham High Street",
+      "city": "Fulham",
+      "state": "London",
+      "country": "UK",
+      "postcode": "SW6"
+    },
+    "location": "Fulham",
+    "site_title": "JDS Electricians Fulham",
+    "meta_title": "Electricians in Fulham | JDS Electrical Services",
+    "meta_description": "Professional electricians in Fulham, London. NICEIC approved, fully insured, 24/7 emergency electrical services.",
+    "logo_url": "jd-electricians-logo.png",
+    "last": "jds"
+  }
+]
