@@ -1,5 +1,5 @@
 ---
-title: Website Change Logger — Verified End-to-End Test
+title: Website Change Logger — Live Verification Run
 description: A temporary file proving the logger records previous and new values separately.
 slug: change-logger-test
 ---
