@@ -1,0 +1,10 @@
+{
+  "$schema": "https://github.com/seomarketer2011/website-change-logger/schemas/website-audit.schema.json",
+  "site_id": "jds-electrician-template-network",
+  "domain": "https://jdselectriciansfulham.co.uk",
+  "production_branch": "main",
+  "repo_kind": "single_site",
+  "replication": "independent",
+  "vertical": "electrician",
+  "log_non_production_changes": true
+}
