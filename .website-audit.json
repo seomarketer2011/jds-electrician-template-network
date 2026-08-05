@@ -6,5 +6,12 @@
   "repo_kind": "single_site",
   "replication": "independent",
   "vertical": "electrician",
-  "log_non_production_changes": true
+  "log_non_production_changes": true,
+  "ignore_globs": [
+    "node_modules/**",
+    "dist/**",
+    "output/**",
+    ".wrangler/**",
+    "CHANGE-LOGGER-TEST.*"
+  ]
 }
