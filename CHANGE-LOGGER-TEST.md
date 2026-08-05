@@ -1,6 +1,6 @@
 ---
-title: Website Change Logger — End-to-End Test
-description: A temporary file used to prove the change logger records real values.
+title: Website Change Logger — Verified End-to-End Test
+description: A temporary file proving the logger records previous and new values separately.
 slug: change-logger-test
 ---
 
