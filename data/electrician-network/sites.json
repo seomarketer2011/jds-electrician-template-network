@@ -19,5 +19,26 @@
     "meta_description": "Professional electricians in Fulham, London. NICEIC approved, fully insured, 24/7 emergency electrical services.",
     "logo_url": "jd-electricians-logo.png",
     "last": "jds"
+  },
+  {
+    "domain": "harlowelectrician.co.uk",
+    "cf_project": "harlowelectrician",
+    "name": "Harlow Electrician",
+    "service_name": "electrician",
+    "phone": "",
+    "email": "info@harlowelectrician.co.uk",
+    "address": {
+      "street": "32 Barn Mead",
+      "city": "Harlow",
+      "state": "Essex",
+      "country": "UK",
+      "postcode": "CM18 6SN"
+    },
+    "location": "Harlow",
+    "site_title": "Harlow Electrician",
+    "meta_title": "Electricians in Harlow | Harlow Electrician",
+    "meta_description": "Qualified local electricians in Harlow, Essex. Domestic and commercial installations, rewires, fuse box upgrades, EICR testing and electrical fault finding.",
+    "logo_url": "",
+    "last": ""
   }
 ]

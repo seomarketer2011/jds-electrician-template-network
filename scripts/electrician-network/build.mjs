@@ -31,6 +31,11 @@ const TEXT_EXTS = new Set([
   ".json", ".md", ".html", ".css", ".svg", ".txt",
 ]);
 
+// Cloudflare Pages config files carry no extension, so TEXT_EXTS misses them.
+// They hold per-site values (_redirects does the www -> apex 301), so they must
+// be token-substituted too or every site ships the seed site's domain.
+const TEXT_BASENAMES = new Set(["_redirects", "_headers"]);
+
 const args = parseArgs(process.argv.slice(2));
 
 if (!existsSync(SITES_JSON)) {
@@ -126,7 +131,8 @@ function substituteTokens(scratch, site) {
   walk(scratch, (file) => {
     const dot = file.lastIndexOf(".");
     const ext = dot === -1 ? "" : file.slice(dot).toLowerCase();
-    if (!TEXT_EXTS.has(ext)) return;
+    const base = file.slice(file.replace(/\\/g, "/").lastIndexOf("/") + 1);
+    if (!TEXT_EXTS.has(ext) && !TEXT_BASENAMES.has(base)) return;
     let content = readFileSync(file, "utf8");
     let changed = false;
     for (const [tok, val] of Object.entries(tokens)) {
