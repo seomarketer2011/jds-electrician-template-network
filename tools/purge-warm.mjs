@@ -39,23 +39,39 @@ export async function purge(host) {
   if (!r.success) r = await fetch(`${API}/zones/${z}/purge_cache`, { method: "POST", headers: H, body: '{"purge_everything":true}' }).then((r) => r.json());
   return r.success ? "purged" : `PURGE FAILED ${JSON.stringify(r.errors)}`;
 }
-// Wait until the custom domain's ORIGIN serves this build: fetch home + root sitemap with a cache-busting query
-// (a different cache key, so it always reaches the live Pages deployment) and compare byte-for-byte with dist/.
-// Purging + warming before the new deployment is live re-caches the OLD pages (London-Electricians-173, 7 Dec 2026).
+// --dist mode. Pages rolls a deployment out file by file, so checking only the home page is not enough
+// (London-Electricians-173, 7 Dec 2026: home new, service pages still old when the warm ran).
+// distPages(): every dist/**/index.html (-> /path/) plus the root sitemap file.
+export function distPages(dist) {
+  const out = [];
+  const walk = (d, rel) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+    if (e.isDirectory()) { if (!e.name.startsWith("_") && !e.name.startsWith(".")) walk(path.join(d, e.name), rel + e.name + "/"); }
+    else if (e.name === "index.html") out.push({ url: "/" + rel, file: path.join(d, e.name) }); } };
+  walk(dist, "");
+  const sm = fs.readdirSync(dist).filter((f) => /^sitemap.*\.xml$/.test(f)).sort((a, b) => (b.includes("index") - a.includes("index")))[0];
+  if (sm) out.push({ url: "/" + sm, file: path.join(dist, sm) });
+  return out;
+}
+// Compare every page with dist. bust=true fetches with a cache-busting query (a different cache key, so it always
+// reaches the live Pages deployment); bust=false reads what the edge serves visitors. 8 at a time.
+export async function compareWithDist(host, pages, bust) {
+  const bad = []; let i = 0;
+  await Promise.all(Array.from({ length: 8 }, async () => { while (i < pages.length) { const p = pages[i++];
+    const u = `https://${host}${p.url}${bust ? `?v=${Date.now()}` : ""}`;
+    try { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(20000) }); const b = Buffer.from(await r.arrayBuffer());
+      if (r.status !== 200 || !b.equals(fs.readFileSync(p.file))) bad.push(`${r.status} ${r.headers.get("cf-cache-status") || ""} age=${r.headers.get("age") || 0} ${p.url}`); }
+    catch (e) { bad.push(`ERR ${p.url}`); } } }));
+  return bad;
+}
+// Before purging: poll until the live origin serves EVERY page of dist (every 3 s, up to 180 s).
 export async function waitForBuild(host, dist, maxMs = 180000) {
-  const files = ["index.html", ...fs.readdirSync(dist).filter((f) => /^sitemap.*\.xml$/.test(f)).slice(0, 1)];
-  const want = files.map((f) => fs.readFileSync(path.join(dist, f)));
-  const t0 = Date.now();
+  const pages = distPages(dist); const t0 = Date.now(); let bad = [];
   while (Date.now() - t0 < maxMs) {
-    let same = true;
-    for (let i = 0; i < files.length && same; i++) {
-      const u = `https://${host}/${files[i] === "index.html" ? "" : files[i]}?deploy-check=${Date.now()}`;
-      try { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(15000) }); same = r.status === 200 && Buffer.from(await r.arrayBuffer()).equals(want[i]); } catch { same = false; }
-    }
-    if (same) return `new build live after ${Math.round((Date.now() - t0) / 1000)} s`;
+    bad = await compareWithDist(host, pages, true);
+    if (!bad.length) return `new build live on all ${pages.length} pages after ${Math.round((Date.now() - t0) / 1000)} s`;
     await new Promise((r) => setTimeout(r, 3000));
   }
-  return `WAIT TIMED OUT after ${maxMs / 1000} s (live origin still differs from ${dist}); purging anyway`;
+  return `WAIT TIMED OUT after ${maxMs / 1000} s: ${bad.length}/${pages.length} pages still differ from ${dist} (e.g. ${bad.slice(0, 3).join(", ")}); purging anyway`;
 }
 
 async function get(u) {
@@ -101,7 +117,15 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
       if (p.includes("no edge-cache rule")) { console.log(`${h}: ${p}, not warmed`); continue; }
       if (p === "purged") await new Promise((r) => setTimeout(r, 2000));
       if (p.startsWith("PURGE FAILED")) bad++;
-      const r = await warm(h); n += r.total; bad += r.bad.length;
+      let r = await warm(h);
+      if (dist && !warmOnly) {   // after the warm: the edge must now serve exactly dist, else purge + warm once more, then fail
+        const pages = distPages(dist); let stale = await compareWithDist(h, pages, false);
+        if (stale.length) { console.log(`${h}: ${stale.length} pages stale at the edge after warm (${stale.slice(0, 3).join(", ")}); purging + warming again`);
+          await purge(h); await new Promise((q) => setTimeout(q, 2000)); r = await warm(h); stale = await compareWithDist(h, pages, false); }
+        console.log(`${h}: edge check ${stale.length ? `FAILED, ${stale.length}/${pages.length} pages differ from dist: ${stale.slice(0, 5).join(", ")}` : `all ${pages.length} pages match dist`}`);
+        bad += stale.length;
+      }
+      n += r.total; bad += r.bad.length;
       console.log(`${h}: ${p ? p + ", " : ""}${r.total} URLs warmed${r.bad.length ? `, ${r.bad.length} NOT 200: ` + r.bad.slice(0, 5).map((b) => `${b.s} ${b.u}`).join(" ") : ""}`);
     }
   }));
