@@ -128,6 +128,14 @@ function substituteTokens(scratch, site) {
     "{{last}}": site.last || "",
     "{{domain}}": site.domain || "",
   };
+  // Dotted aliases. about.astro uses {{address.city}}/{{address.state}}; without
+  // these the token survives substitution and Astro parses the leftover
+  // {address.city} as a JS expression, failing every build with
+  // 'Expected "}" but found "."'.
+  tokens["{{address.street}}"] = tokens["{{street}}"];
+  tokens["{{address.city}}"] = tokens["{{city}}"];
+  tokens["{{address.state}}"] = tokens["{{state}}"];
+  tokens["{{address.postcode}}"] = tokens["{{postcode}}"];
   walk(scratch, (file) => {
     const dot = file.lastIndexOf(".");
     const ext = dot === -1 ? "" : file.slice(dot).toLowerCase();
