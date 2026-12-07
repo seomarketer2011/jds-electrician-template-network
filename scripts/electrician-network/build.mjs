@@ -56,7 +56,7 @@ for (const site of sites) {
     console.log("  tokens substituted");
     if (!args.dry_run) {
       runBuild(scratch);
-      if (!args.skip_deploy) runDeploy(scratch, cfProject);
+      if (!args.skip_deploy) { runDeploy(scratch, cfProject); purgeAndWarm(site.domain); }
     }
     console.log("  OK");
     results.ok.push({ ...site, cfProject });
@@ -164,6 +164,13 @@ function runDeploy(scratch, project) {
   console.log(`  deploying to CF Pages project '${project}'…`);
   sh("npx", ["wrangler", "pages", "deploy", "dist",
     "--project-name", project, "--branch", "main", "--commit-dirty=true"], scratch);
+}
+
+// The zone caches every page at the Cloudflare edge for 30 days (Dec 2026, tools/purge-warm.mjs):
+// purge this host and re-warm its pages after a deploy, or visitors keep the old build. Never fails the deploy.
+function purgeAndWarm(domain) {
+  const r = spawnSync(process.execPath, [join(ROOT, "tools", "purge-warm.mjs"), domain], { stdio: "inherit", env: process.env });
+  if (r.status !== 0) console.warn(`  purge/warm reported problems for ${domain}`);
 }
 
 function sh(cmd, cmdArgs, cwd) {

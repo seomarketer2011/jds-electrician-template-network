@@ -65,3 +65,9 @@ The template was extracted (fresh snapshot, no history) from the
 The JDS Fulham site data was recovered from that repo's build records. The
 original build used the legacy CSV/dashboard engine; this repo replaces that
 with the self-contained `build.mjs` above.
+
+## Edge cache (Dec 2026)
+The jdselectriciansfulham.co.uk zone caches every page at the Cloudflare edge for 30 days (Cache Rule + Smart
+Tiered Cache + TLS 1.2, set by `Desktop/Ehsan Khan/20 Edge Speed/zone-speed.mjs`). `build.mjs` therefore runs
+`tools/purge-warm.mjs <domain>` after each deploy (needs CLOUDFLARE_EMAIL + CLOUDFLARE_API_KEY). The 6-hourly US
+warm for this site runs from the `edge-cache-warm` repo.
